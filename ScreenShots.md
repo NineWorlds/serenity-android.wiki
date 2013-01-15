@@ -1,4 +1,4 @@
-The following are work in progress screen shots of the main sections of the app.  More will be added as time progresses.
+The following are work in progress screen shots of the main sections of the app.  More will be added as time progresses.  Some of these are displayed on my 37" 720p TV running Google TV with a Vizio Costar, others are snapshots from the Android Google TV Emulator.
 
 # Main Menu
 
