@@ -2,6 +2,12 @@ The following are work in progress screen shots of the main sections of the app.
 
 # Main Menu
 
+<img src="https://lh5.googleusercontent.com/-auxdYXIBEHY/UPN4ncFwxvI/AAAAAAAADig/mptBrrDRvF8/s800/13%2520-%25202.jpg"/>
+
+<img src="https://lh4.googleusercontent.com/-tbsRLDdRtOY/UPN4nQ9bMRI/AAAAAAAADio/HICE-mRwGKU/s800/13%2520-%25203.jpg"/>
+
+<img src="https://lh4.googleusercontent.com/-dpdOhg7qR1c/UPN4nQgDuzI/AAAAAAAADi0/F8L8XPJzbuE/s800/13%2520-%25204.jpg"/>
+
 
 # Movie Browser
 
