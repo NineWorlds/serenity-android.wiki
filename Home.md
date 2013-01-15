@@ -1,1 +1,4 @@
-Welcome to the plexapp-client wiki!
+Welcome to the Serenity for Google TV wiki!
+
+* [[ScreenShots]]
+ 
