@@ -1,11 +1,12 @@
 Welcome to the Serenity for Google TV wiki!
 
-* [[ScreenShots]]
+*Serenity for Google TV* is a Plex Media Server client.  It is an alternative Google TV application for browsing and playing content served by a plex media server.  This is very much still in development and currently only Direct Play of video content is supported.   Transcoding support may be offered at a later date.   This is an open source project so the code is freely available and can be forked and modified.  Contributions are always welcome from the community.
+
 
 0.5.0 Available
 ====
 
-This is the first version that can be used to Browse and Playback TV Shows and Movies. Even though in an Alpha state it is stable enough for daily use.
+This is the first version that can be used to Browse and Playback TV Shows and Movies. Even though in an Alpha state it is stable enough for daily use.  View the [[ScreenShots]] of the app to see what you can expect.
 
 Download: http://kingargyle.github.com/googletv/serenity/alpha/Serenity-0.5.0.apk
 
