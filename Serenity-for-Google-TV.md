@@ -27,6 +27,7 @@ _You will need to sideload this app, it is not available in the playstore_
 
 Report Issues at: https://github.com/kingargyle/plexapp-client/issues
 
+* Full Screen browsing.  Each screen is optimized to make full use of the larger tv screensize and 10ft viewing experience.
 * Server Preferences - Plex Media Server IP Address and Port number.  Access either through Menu key, or Settings main menu
 * Tested and developed using a Vizio Costar and Plex Media Server 0.9.7.x, other versions may work.
 * Implements Movie Browsing and playback through external video player.
@@ -38,4 +39,4 @@ Report Issues at: https://github.com/kingargyle/plexapp-client/issues
 
 This needs people test it and kick it's tires.  I only have a Vizio Costar to test and develop with so, I need people with other devices to help test this out.  I have tested against Plex Media Server for Linux v0.9.7.11.  If you run into issues please file a bug with the version of plex media server, and the google tv device (model number as well) that you are using.  Please be as descriptive as possible when reporting issues.
 
- 
+For more information about the app and for Open Source projects and Creative Commons Licensed projects used in the application, see the [README](https://github.com/kingargyle/plexapp-client#readme) file.
