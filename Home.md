@@ -4,6 +4,17 @@ Welcome to the Serenity for Google TV wiki!
 
 This is optimized for home use with a large screen TV, it may run on a tablet but it is not optimized for that device.
 
+Compatibility:
+
+* Google TV 2.x or higher
+* Tested with Vizio CoStar should work with all Google TV devices as nothing specific from the costar is used.
+
+Recommended companion apps:
+
+* [aVia Media Player](https://play.google.com/store/apps/details?id=com.videon.android.mediaplayer&feature=nav_result#?t=W251bGwsMSwyLDNd)
+* [ViMu Player for Google TV](https://play.google.com/store/apps/details?id=net.gtvbox.videoplayer)
+
+Either of these is needed for playback support.  Currently their is no built in video player and the app passes this off to any app that can play the file.
 
 0.5.0 Available
 ====
