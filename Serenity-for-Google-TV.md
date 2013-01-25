@@ -13,11 +13,28 @@ Compatibility:
 
 
 Recommended companion apps:
+----
 
 * [aVia Media Player](https://play.google.com/store/apps/details?id=com.videon.android.mediaplayer&feature=nav_result#?t=W251bGwsMSwyLDNd)
 * [ViMu Player for Google TV](https://play.google.com/store/apps/details?id=net.gtvbox.videoplayer)
 
 Either of these is needed for playback support.  Currently their is no built in video player and the app passes this off to any app that can play the file.
+
+Reporting Bugs:
+---
+
+When reporting bugs please provide the output of the following URLs, particularly the Server Version you are using as this will help us debug why menu items are not displaying:
+
+http://192.168.0.108:32400/servers
+
+I also need from the following URL what it says under type:
+
+http://192.168.0.108:32400/library/sections
+
+Replace the 192.168.0.108 with the IP Address for your server.  If possible include the RAW XML output as we can then add these to integration and regression tests.
+
+In the bug report you can keep the XML intact by indenting it 3 spaces.
+
 
 0.5.0 Available
 ====
