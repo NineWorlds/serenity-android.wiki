@@ -23,6 +23,12 @@ Either of these is needed for playback support.  Currently their is no built in 
 Reporting Bugs:
 ---
 
+*You need to know your plex media server's local ip address*.   Serenity uses this to access the server and if it is wrong, the only menu item that will show will be the Settings menu.   To test that you have the correct IP address, you can open the Plex Media Server's web application in your browser.  If your ip address was 192.168.0.108 for example, you can access the web application by entering the following url:
+
+http://192.168.0.108:32400/web
+
+Replace the ip address with your ip address and if the web app comes up that is the IP address to use when setting up Serenity.
+
 When reporting bugs please provide the output of the following URLs, particularly the Server Version you are using as this will help us debug why menu items are not displaying:
 
 http://192.168.0.108:32400/servers
