@@ -5,9 +5,12 @@ Welcome to the Serenity for Google TV wiki!
 This is optimized for home use with a large screen TV, it may run on a tablet but it is not optimized for that device.
 
 Compatibility:
+-----
 
 * Google TV 2.x or higher
 * Tested with Vizio CoStar should work with all Google TV devices as nothing specific from the costar is used.
+* Tested with Plex Media Server 0.9.7.11.  Reports that 0.9.6.9 should work, other versions we need help from the community to debug.
+
 
 Recommended companion apps:
 
