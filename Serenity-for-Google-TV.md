@@ -18,7 +18,7 @@ Recommended companion apps:
 * [aVia Media Player](https://play.google.com/store/apps/details?id=com.videon.android.mediaplayer&feature=nav_result#?t=W251bGwsMSwyLDNd)
 * [ViMu Player for Google TV](https://play.google.com/store/apps/details?id=net.gtvbox.videoplayer)
 
-Either of these is needed for playback support.  Currently their is no built in video player and the app passes this off to any app that can play the file.
+Either of these is needed for playback support.  You can also use the Internal player which provides additional On Screen Display information.
 
 Reporting Bugs:
 ---
