@@ -41,6 +41,24 @@ Replace the 192.168.0.108 with the IP Address for your server.  If possible incl
 
 In the bug report you can keep the XML intact by indenting it 3 spaces.
 
+0.6.0 Available
+====
+
+Download: http://kingargyle.github.com/googletv/serenity/alpha/Serenity-0.6.0.apk
+
+* Issue #5 which was causing some menus to no appear for some users.
+* Add Summary information for tv shows/movies
+* Add Title for tv show/movie
+* Remove needless Playing textview
+* Expanded Summary field and adjust text size.
+* Tie OSD to INFO key use it to Hide and Show it.
+* Pause/Play from remote
+* Seek via mouse pad adjust slider
+* Option in preferences to use internal or external player
+
+All videos are played via Direct Play, no transcoding happens.  So Vizio CoStar owners with AC3 or DTS audio tracks in their shows or movies and no AVR to do decoding, sorry not for you yet.  The TV Show and Movie Browser will let you know though if there is a Dolby Digital or DTS soundtrack so you are forewarned ahead of time.
+
+
 
 0.5.0 Available
 ====
