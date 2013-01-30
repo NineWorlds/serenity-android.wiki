@@ -46,6 +46,7 @@ In the bug report you can keep the XML intact by indenting it 3 spaces.
 
 Download: http://kingargyle.github.com/googletv/serenity/alpha/Serenity-0.6.0.apk
 
+* Added some debugging dialogs to help detect connectivity issues.
 * Issue #5 which was causing some menus to no appear for some users.
 * Add Summary information for tv shows/movies
 * Add Title for tv show/movie
