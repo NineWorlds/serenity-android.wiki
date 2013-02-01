@@ -41,6 +41,18 @@ Replace the 192.168.0.108 with the IP Address for your server.  If possible incl
 
 In the bug report you can keep the XML intact by indenting it 3 spaces.
 
+0.6.1 Available
+====
+
+This is primarily a bug fix release.
+
+Download: http://kingargyle.github.com/googletv/serenity/alpha/Serenity-0.6.1.apk
+
+* Fix issue on some systems where Movies weren't displaying
+* Fix issue with duration counters in Internal Video Player not displaying correctly.
+* New Icon/Logo for the app.
+
+
 0.6.0 Available
 ====
 
