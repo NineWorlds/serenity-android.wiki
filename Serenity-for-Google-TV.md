@@ -8,8 +8,10 @@ Compatibility:
 -----
 
 * Google TV 2.x or higher
-* Tested with Vizio CoStar should work with all Google TV devices as nothing specific from the costar is used.
+* Test with the following devices:  Logitech Revue, Vizio Costar, Sony GTV devices.  Others should work as well.
 * Tested with Plex Media Server 0.9.7.11, 0.9.7.7, 0.9.7.3.  Reports that 0.9.6.9 should work, other versions we need help from the community to debug.
+
+**Note that some users are reporting issues when trying to install after downloading using the Google TV internal chrome web browser.  Try downloading from a PC and using FTP or a usb stick to put the apk on the device.  Then use an app like ES File Explorer to install the APK.**
 
 
 Recommended companion apps:
@@ -17,6 +19,7 @@ Recommended companion apps:
 
 * [aVia Media Player](https://play.google.com/store/apps/details?id=com.videon.android.mediaplayer&feature=nav_result#?t=W251bGwsMSwyLDNd)
 * [ViMu Player for Google TV](https://play.google.com/store/apps/details?id=net.gtvbox.videoplayer)
+* [ES File Explorer](https://play.google.com/store/apps/details?id=com.estrongs.android.pop) for installing the APK.
 
 Either of these is needed for playback support.  You can also use the Internal player which provides additional On Screen Display information.
 
@@ -39,7 +42,24 @@ http://192.168.0.108:32400/library/sections
 
 Replace the 192.168.0.108 with the IP Address for your server.  If possible include the RAW XML output as we can then add these to integration and regression tests.
 
-In the bug report you can keep the XML intact by indenting it 3 spaces.
+In addtion for movies and tv shows, we need information from the all section.   Assuming your movies are in key 1, the following will return the information:
+
+http://192.168.0.108:32400/library/sections/1/all
+
+In the bug report you can keep the XML intact by indenting it 5 spaces.
+
+0.6.2 Available
+====
+
+This is primarily a bug fix release.
+
+The on screen display for the internal player can be brought up with the INFO button on the remote.
+
+Download: http://kingargyle.github.com/googletv/serenity/alpha/Serenity-0.6.2.apk
+
+* Fix Issue #9 - Error when loading Movies with multiple media elements
+* Refactor Main Menu and Browsing layouts for easier expansion in the future.
+* Fix issue with info graphics getting cut off on the left hand side with movie browsing.
 
 0.6.1 Available
 ====
