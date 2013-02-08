@@ -4,6 +4,17 @@
 
 This is optimized for home use with a large screen TV, it may run on a tablet but it is not optimized for that device.
 
+Donate:
+This project is an open source project, and is currently free as in beer.   To help provide support to further the project, please consider making a donation.   
+
+<form action="https://www.paypal.com/cgi-bin/webscr" method="post">
+<input type="hidden" name="cmd" value="_s-xclick">
+<input type="hidden" name="hosted_button_id" value="W7GSTC8G3966N">
+<input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif" border="0" name="submit" alt="PayPal - The safer, easier way to pay online!">
+<img alt="" border="0" src="http://www.paypalobjects.com/en_US/i/scr/pixel.gif" width="1" height="1">
+</form>
+
+
 Compatibility:
 -----
 
