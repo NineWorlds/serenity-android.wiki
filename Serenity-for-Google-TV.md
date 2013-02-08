@@ -6,7 +6,7 @@ This is optimized for home use with a large screen TV, it may run on a tablet bu
 
 Donations:
 ----
-Donations to the project are appreciated.  This is a project developed as a hobby.  While this is open and free software, it does take time to develop.  A portion of the money after all PayPal fees will go to support the <a href="http://www.chaanimalshelter.org/">CHA Animal Shelter of Columbus, OH</a>.
+Donations to the project are appreciated.  This is a project developed as a hobby.  While this is open and free software, it does take time to develop.  A portion of the money after all PayPal fees will go to support the <a href="http://www.chaanimalshelter.org/">CHA Animal Shelter of Columbus, OH</a>.  Donations to this project is not tax deductible.  You may also donate directly to the CHA Animal Shelter through their website.
 
 <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=W7GSTC8G3966N"><img alt="" border="0" src="https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif"></a>
 
