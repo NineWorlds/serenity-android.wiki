@@ -5,6 +5,8 @@
 This is optimized for home use with a large screen TV, it may run on a tablet but it is not optimized for that device.
 
 Donate:
+----
+
 This project is an open source project, and is currently free as in beer.   To help provide support to further the project, please consider making a donation. 
 
 <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=W7GSTC8G3966N"><img alt="" border="0" src="https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif"></a>
