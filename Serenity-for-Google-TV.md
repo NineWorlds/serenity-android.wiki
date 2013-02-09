@@ -54,6 +54,15 @@ http://192.168.0.108:32400/library/sections/1/all
 
 In the bug report you can keep the XML intact by indenting it 5 spaces.
 
+0.7.0 (In Development)
+====
+
+* Fix Force Close issue with OSD display and pressing Back button.
+* Speed up screen drawing, reduce needless screen refreshes.
+* Screens now remember their position in galleries and don't restart from beginning if coming back into a screen or from playing a video.
+* Add basic category support for filtering by All, Newest, On Deck, Unwatched.
+
+
 0.6.2 Available
 ====
 
