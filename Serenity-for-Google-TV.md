@@ -54,13 +54,16 @@ http://192.168.0.108:32400/library/sections/1/all
 
 In the bug report you can keep the XML intact by indenting it 5 spaces.
 
-0.7.0 (In Development)
+0.7.0 Available
 ====
+
+Download: http://kingargyle.github.com/googletv/serenity/alpha/Serenity-0.7.0.apk
 
 * Fix Force Close issue with OSD display and pressing Back button.
 * Speed up screen drawing, reduce needless screen refreshes.
 * Screens now remember their position in galleries and don't restart from beginning if coming back into a screen or from playing a video.
-* Add basic category support for filtering by All, Newest, On Deck, Unwatched.
+* Add ability to filter by Category and Secondary categories for Movies.
+* Possible fix for aspect ratios on LG tvs.
 
 
 0.6.2 Available
