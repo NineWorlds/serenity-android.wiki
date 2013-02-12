@@ -135,3 +135,8 @@ Report Issues at: https://github.com/kingargyle/plexapp-client/issues
 This needs people test it and kick it's tires.  I only have a Vizio Costar to test and develop with so, I need people with other devices to help test this out.  I have tested against Plex Media Server for Linux v0.9.7.11.  If you run into issues please file a bug with the version of plex media server, and the google tv device (model number as well) that you are using.  Please be as descriptive as possible when reporting issues.
 
 For more information about the app and for Open Source projects and Creative Commons Licensed projects used in the application, see the [README](https://github.com/kingargyle/plexapp-client#readme) file.
+
+<a title="web analytics" href="http://statcounter.com/"
+target="_blank"><img
+src="http://c.statcounter.com/8703312/0/f6eb1cb3/1/"
+alt="web analytics" style="border:none;"></a>
