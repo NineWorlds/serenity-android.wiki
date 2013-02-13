@@ -6,12 +6,24 @@ This is optimized for home use with a large screen TV, as of 0.7.1 it will run o
 
 View the [[ScreenShots]] of the app to see what you can expect.
 
+##### Table of Contents
+
+*[Compatibility](#compatibility)
+*[Downloads](#downloads)
+*[Bug Report](#bugreports)
+*[Recommended Apps](#recommendedapps)
+
+*[Donations](#donations)
+
+
+<a name="donations"/>
 Donations:
 ----
 Donations to the project are appreciated.  This is a project developed as a hobby.  While this is open and free software, it does take time to develop.  A portion of the money after all PayPal fees will go to support the <a href="http://www.chaanimalshelter.org/">CHA Animal Shelter of Columbus, OH</a>.  Donations to this project is not tax deductible.  You may also donate directly to the CHA Animal Shelter through their website.
 
 <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=W7GSTC8G3966N"><img alt="" border="0" src="https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif"></a>
 
+<a name="compatibility"/>
 Compatibility:
 -----
 
@@ -23,7 +35,7 @@ Compatibility:
 
 **Note that some users are reporting issues when trying to install after downloading using the Google TV internal chrome web browser.  Try downloading from a PC and using FTP or a usb stick to put the apk on the device.  Then use an app like ES File Explorer to install the APK.**
 
-
+<a name="recommendedapps"/>
 Recommended companion apps:
 ----
 
@@ -34,6 +46,7 @@ Recommended companion apps:
 
 You can also use the Internal player which provides additional On Screen Display information.  External player is recommended for Tablets because of limited codec support on most of those devices.
 
+<a name="bugreports"/>
 Reporting Bugs:
 ---
 
@@ -59,6 +72,7 @@ http://192.168.0.108:32400/library/sections/1/all
 
 In the bug report you can keep the XML intact by indenting it 5 spaces.
 
+<a name="downloads"/>
 0.7.1 Available
 ====
 
