@@ -14,7 +14,7 @@ Compatibility:
 -----
 
 * Google TV 2.x or higher
-* Test with the following devices:  Logitech Revue, Vizio Costar, Sony GTV devices.  Others should work as well.
+* Test with the following devices:  Logitech Revue, LG, Vizio Costar, and Sony GTV devices.  Others should work as well.
 * Tested with Plex Media Server 0.9.7.11, 0.9.7.7, 0.9.7.3.  Reports that 0.9.6.9 should work, other versions we need help from the community to debug.
 
 **Note that some users are reporting issues when trying to install after downloading using the Google TV internal chrome web browser.  Try downloading from a PC and using FTP or a usb stick to put the apk on the device.  Then use an app like ES File Explorer to install the APK.**
@@ -53,6 +53,18 @@ In addtion for movies and tv shows, we need information from the all section.   
 http://192.168.0.108:32400/library/sections/1/all
 
 In the bug report you can keep the XML intact by indenting it 5 spaces.
+
+0.7.1 Available
+====
+
+Download: http://kingargyle.github.com/googletv/serenity/alpha/Serenity-0.7.1.apk
+
+This is a bug fix release, and one special item.
+
+* Fix Aspect Ratio on LG TVs. Issue #12
+* Fix issue with TV Shows causing Force Closes when they are missing metadata.  Issue #13
+
+*The special item is that this version can also be sideloaded onto Tablets or Phones.  It is not optimized for those environments but it does run.  When running on a phone or tablet, the app prefers to use an external video player (i.e. like MX Player).  This may also work on the various Android USB sticks.  This is very experimental, and the main focus is still Google TV.*
 
 0.7.0 Available
 ====
