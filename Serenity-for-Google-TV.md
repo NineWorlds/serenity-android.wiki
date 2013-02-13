@@ -1,4 +1,4 @@
-<img src="https://lh4.googleusercontent.com/-pIUl_z06YOo/UQqxNcd4PpI/AAAAAAAAAAY/qfp5oWniFpM/w121-h119-p-k/Serenity.png" alt="Serenity for Google TV" align="left" /> **Welcome to the Serenity for Google TV wiki!**
+<img src="https://lh3.googleusercontent.com/-lHejTikqvz4/URvZGfEGojI/AAAAAAAADtM/YnxXIVoBye8/s331/serenity_logo2.png" alt="Serenity for Google TV" align="left" /> **Welcome to the Serenity for Google TV wiki!**
 
 *Serenity for Google TV* is a [Plex Media Server](http://www.plexapp.com/) client.  It is an alternative Google TV application for browsing and playing content served by a plex media server.   This is very much still in development and currently only Direct Play of video content is supported.   Transcoding support may be offered at a later date.   This is an open source project so the code is freely available and can be forked and modified.  Contributions are always welcome from the community.
 
