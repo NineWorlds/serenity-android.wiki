@@ -14,7 +14,9 @@ Compatibility:
 -----
 
 * Google TV 2.x or higher
+* Android 3.2 or higher for tablets
 * Test with the following devices:  Logitech Revue, LG, Vizio Costar, and Sony GTV devices.  Others should work as well.
+* Nexus 7 running Android 4.2.1
 * Tested with Plex Media Server 0.9.7.11, 0.9.7.7, 0.9.7.3.  Reports that 0.9.6.9 should work, other versions we need help from the community to debug.
 
 **Note that some users are reporting issues when trying to install after downloading using the Google TV internal chrome web browser.  Try downloading from a PC and using FTP or a usb stick to put the apk on the device.  Then use an app like ES File Explorer to install the APK.**
@@ -25,9 +27,10 @@ Recommended companion apps:
 
 * [aVia Media Player](https://play.google.com/store/apps/details?id=com.videon.android.mediaplayer&feature=nav_result#?t=W251bGwsMSwyLDNd)
 * [ViMu Player for Google TV](https://play.google.com/store/apps/details?id=net.gtvbox.videoplayer)
+* [MX Player](https://play.google.com/store/apps/details?id=com.mxtech.videoplayer.ad&hl=en) recommended for use on a Tablet as an external player.
 * [ES File Explorer](https://play.google.com/store/apps/details?id=com.estrongs.android.pop) for installing the APK.
 
-Either of these is needed for playback support.  You can also use the Internal player which provides additional On Screen Display information.
+You can also use the Internal player which provides additional On Screen Display information.  External player is recommended for Tablets because of limited codec support on most of those devices.
 
 Reporting Bugs:
 ---
