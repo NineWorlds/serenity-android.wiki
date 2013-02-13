@@ -73,6 +73,9 @@ http://192.168.0.108:32400/library/sections/1/all
 In the bug report you can keep the XML intact by indenting it 5 spaces.
 
 <a name="downloads"/>
+Downloads:
+-----
+
 0.7.1 Available
 ====
 
