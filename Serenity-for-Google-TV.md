@@ -64,7 +64,7 @@ This is a bug fix release, and one special item.
 * Fix Aspect Ratio on LG TVs. Issue #12
 * Fix issue with TV Shows causing Force Closes when they are missing metadata.  Issue #13
 
-*The special item is that this version can also be sideloaded onto Tablets or Phones.  It is not optimized for those environments but it does run.  When running on a phone or tablet, the app prefers to use an external video player (i.e. like MX Player).  This may also work on the various Android USB sticks.  This is very experimental, and the main focus is still Google TV.*
+**The special item is that this version can also be sideloaded onto Tablets or Phones.  It is not optimized for those environments but it does run.  When running on a phone or tablet, the app prefers to use an external video player (i.e. like MX Player).  This may also work on the various Android USB sticks.  This is very experimental, and the main focus is still Google TV.**
 
 0.7.0 Available
 ====
