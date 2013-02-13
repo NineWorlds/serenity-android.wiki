@@ -9,7 +9,7 @@ View the [[ScreenShots]] of the app to see what you can expect.
 ##### Table of Contents
 
 * [Compatibility](#compatibility)
-* [Downloads](#downloads)
+* [APK Downloads](#downloads)
 * [Bug Report](#bugreports)
 * [Recommended Apps](#recommendedapps)
 
