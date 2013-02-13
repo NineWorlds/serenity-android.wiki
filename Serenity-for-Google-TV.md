@@ -8,12 +8,12 @@ View the [[ScreenShots]] of the app to see what you can expect.
 
 ##### Table of Contents
 
-*[Compatibility](#compatibility)
-*[Downloads](#downloads)
-*[Bug Report](#bugreports)
-*[Recommended Apps](#recommendedapps)
+* [Compatibility](#compatibility)
+* [Downloads](#downloads)
+* [Bug Report](#bugreports)
+* [Recommended Apps](#recommendedapps)
 
-*[Donations](#donations)
+* [Donations](#donations)
 
 
 <a name="donations"/>
