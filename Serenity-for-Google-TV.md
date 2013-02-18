@@ -12,9 +12,10 @@ View the [[ScreenShots]] of the app to see what you can expect.
 * [[Contributing]]
 * [Compatibility](#compatibility)
 * [Features](#features)
+* [Recommended Apps](#recommendedapps)
+
 * [[Downloads]]
 * [Bug Report](#bugreports)
-* [Recommended Apps](#recommendedapps)
 
 * [Donations](#donations)
 
@@ -38,16 +39,6 @@ Compatibility:
 
 **Note that some users are reporting issues when trying to install after downloading using the Google TV internal chrome web browser.  Try downloading from a PC and using FTP or a usb stick to put the apk on the device.  Then use an app like ES File Explorer to install the APK.**
 
-<a name="recommendedapps"/>
-Recommended companion apps:
-----
-
-* [aVia Media Player](https://play.google.com/store/apps/details?id=com.videon.android.mediaplayer&feature=nav_result#?t=W251bGwsMSwyLDNd)
-* [ViMu Player for Google TV](https://play.google.com/store/apps/details?id=net.gtvbox.videoplayer)
-* [MX Player](https://play.google.com/store/apps/details?id=com.mxtech.videoplayer.ad&hl=en) recommended for use on a Tablet as an external player.
-* [ES File Explorer](https://play.google.com/store/apps/details?id=com.estrongs.android.pop) for installing the APK.
-
-You can also use the Internal player which provides additional On Screen Display information.  External player is recommended for Tablets because of limited codec support on most of those devices.
 
 <a name="features"/>
 Features
@@ -73,6 +64,18 @@ The app provides access to your Plex Media Server data that is served locally.  
 * Filter browsing views by Recently Added, Recently Viewed, Unwatched, On Deck, and much more.
 
 Transcoding of videos is currently not supported.  While this is planned for future versions there is no current time frame for this support.  In many cases if an external player is used on Tablets, transcoding of local media is not necessary.   In many cases for Google TV, content can be played directly, only in limited cases like the Vizio Costar and Dolby Digital and DTS would transcoding be useful if an AV receiver or sound bar that supports those formats is not in use.
+
+<a name="recommendedapps"/>
+Recommended companion apps:
+----
+
+* [aVia Media Player](https://play.google.com/store/apps/details?id=com.videon.android.mediaplayer&feature=nav_result#?t=W251bGwsMSwyLDNd)
+* [ViMu Player for Google TV](https://play.google.com/store/apps/details?id=net.gtvbox.videoplayer)
+* [MX Player](https://play.google.com/store/apps/details?id=com.mxtech.videoplayer.ad&hl=en) recommended for use on a Tablet as an external player.
+* [ES File Explorer](https://play.google.com/store/apps/details?id=com.estrongs.android.pop) for installing the APK.
+
+You can also use the Internal player which provides additional On Screen Display information.  External player is recommended for Tablets because of limited codec support on most of those devices.
+
 
 <a name="bugreports"/>
 Reporting Bugs:
