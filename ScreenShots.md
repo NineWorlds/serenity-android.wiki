@@ -27,6 +27,11 @@ The following are work in progress screen shots of the main sections of the app.
 
 <img src="https://lh4.googleusercontent.com/-zM_7XmzyZSw/UQG5aBJ2glI/AAAAAAAADqY/MacGhis8Rfk/s912/IMAG0793.jpg"/>
 
+# Internal Video Player
+
+<img src="https://lh4.googleusercontent.com/-P4b1pqZgnc8/USAksu_v8eI/AAAAAAAADvQ/ilQeXBQd-XU/s1007/13+-+1"/>
+
+
 <a title="web analytics" href="http://statcounter.com/"
 target="_blank"><img
 src="http://c.statcounter.com/8703312/0/f6eb1cb3/1/"
