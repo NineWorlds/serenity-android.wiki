@@ -8,6 +8,9 @@ View the [[ScreenShots]] of the app to see what you can expect.
 
 ##### Table of Contents
 
+* [[License]]
+* [[Contributing]]
+* [[Downloads]]
 * [Compatibility](#compatibility)
 * [APK Downloads](#downloads)
 * [Bug Report](#bugreports)
