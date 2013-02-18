@@ -9,6 +9,8 @@ The app requires the following permissions:
 * Write to External Storage - For caching of downloaded images from the Plex Media Server.
 * Access Network State - See Internet permission.
 
+**Note:** This app makes use of BugSense for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  This is implemented as part of 0.8.0.  Learn more about [BugSense](https://github.com/bugsense/bugsense-android).
+
 0.8.0 Available
 ====
 
