@@ -13,7 +13,7 @@ View the [[ScreenShots]] of the app to see what you can expect.
 * [Compatibility](#compatibility)
 * [Features](#features)
 * [Recommended Apps](#recommendedapps)
-* [Get the App (i.e Download)][[Downloads]]
+* [[Downloads]] - Get the App.
 * [Bug Report](#bugreports)
 * [Donations](#donations)
 
