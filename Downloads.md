@@ -9,6 +9,32 @@ The app requires the following permissions:
 * Write to External Storage - For caching of downloaded images from the Plex Media Server.
 * Access Network State - See Internet permission.
 
+0.8.0 Available
+====
+
+Download: http://kingargyle.github.com/googletv/serenity/alpha/Serenity-0.8.0.apk
+
+* Respond to Stop key on remotes.
+* Force landscape mode for all activities.
+* OSD is shown when on touch event is fired on tablets.
+* Hide Status Bar on Tablets when playing move and OSD is not shown.
+* OSD responds to Tablet touch events.
+* Remove title bar of Progress bar for movie retrieval.
+* Set version name to 0.8.0.
+* Implement skip forward and skip backwards for Remote keys.  This skips in 10 seconds increments.
+* Refactor On Screen Display
+    * Moves title to the top of the screen.
+    * Removes on screen clock.
+    * Expands summary to fill entire width of the screen.
+    * Adds a poster of the movie/tv series playing to the bottom left
+    * Add basic info about the video being played (audio format, video format, etc).
+    * Make better use of available space.
+* Implemented Progress update of Plex Meta Data for currently playing video.
+* Resume or Restart video for previously played videos.
+* Update Watch status.
+* Network IO moved to background thread.
+* Progress Dialogs for video browser activities.
+
 
 0.7.1 Available
 ====
