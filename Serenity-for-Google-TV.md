@@ -10,9 +10,9 @@ View the [[ScreenShots]] of the app to see what you can expect.
 
 * [[License]]
 * [[Contributing]]
-* [[Downloads]]
 * [Compatibility](#compatibility)
-* [APK Downloads](#downloads)
+* [Features](#features)
+* [[Downloads]]
 * [Bug Report](#bugreports)
 * [Recommended Apps](#recommendedapps)
 
@@ -48,6 +48,31 @@ Recommended companion apps:
 * [ES File Explorer](https://play.google.com/store/apps/details?id=com.estrongs.android.pop) for installing the APK.
 
 You can also use the Internal player which provides additional On Screen Display information.  External player is recommended for Tablets because of limited codec support on most of those devices.
+
+<a name="features"/>
+Features
+---
+
+The app provides access to your Plex Media Server data that is served locally.  It is optimized for a 10ft viewing experience but works well on 7inch or larger android tablet screens.
+
+* Optimized for 720p or larger video resolutions. 
+* Movie Browsing - Browse your existing content.
+* TV Show/Series Browsing - Browse your TV/Show and Series.
+* Category and Secondary Category filters for Movies
+* Ability to use an External player if you have one you particularly like.  
+  * External players are recommended for use with Tablets as codec availability is better.
+* Internal Video player that makes use of Plex Media Server metadata for playback.
+  * TV Show/Movie Poster
+  * Video Resolution
+  * Audio Format
+  * Video Format
+  * Audio Channels
+* Resume ability for picking up where you left off with a video.
+* Preference setting to use the Plex Media Server calculated aspect ratio for playback.
+* Movie/TV Show watched/unwatched count.
+* Filter browsing views by Recently Added, Recently Viewed, Unwatched, On Deck, and much more.
+
+Transcoding of videos is currently not supported.  While this is planned for future versions there is no current time frame for this support.  In many cases if an external player is used on Tablets, transcoding of local media is not necessary.   In many cases for Google TV, content can be played directly, only in limited cases like the Vizio Costar and Dolby Digital and DTS would transcoding be useful if an AV receiver or sound bar that supports those formats is not in use.
 
 <a name="bugreports"/>
 Reporting Bugs:
