@@ -27,6 +27,9 @@ The following are work in progress screen shots of the main sections of the app.
 
 <img src="https://lh4.googleusercontent.com/-zM_7XmzyZSw/UQG5aBJ2glI/AAAAAAAADqY/MacGhis8Rfk/s912/IMAG0793.jpg"/>
 
+<img src="https://lh6.googleusercontent.com/-NpyTxnYdZzk/USAhYDyDRLI/AAAAAAAADuw/CXT-oAS8FFM/s1007/13+-+1"/>
+
+
 # Internal Video Player
 
 <img src="https://lh4.googleusercontent.com/-P4b1pqZgnc8/USAksu_v8eI/AAAAAAAADvQ/ilQeXBQd-XU/s1007/13+-+1"/>
