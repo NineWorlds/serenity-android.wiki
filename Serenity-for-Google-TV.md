@@ -13,12 +13,9 @@ View the [[ScreenShots]] of the app to see what you can expect.
 * [Compatibility](#compatibility)
 * [Features](#features)
 * [Recommended Apps](#recommendedapps)
-
 * [[Downloads]]
 * [Bug Report](#bugreports)
-
 * [Donations](#donations)
-
 
 <a name="donations"/>
 Donations:
