@@ -1,5 +1,4 @@
-Downloads:
------
+This project is currently not in the google play store, but can be downloaded on to your device and installed manually.  Please make sure you have "Allow Unknown sources checked" in your devices settings.  This application is best optimized for 7inch or larger screens, and is ideally used on a Google TV device.
 
 0.7.1 Available
 ====
