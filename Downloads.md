@@ -13,7 +13,18 @@ The app requires the following permissions:
 * Write to External Storage - For caching of downloaded images from the Plex Media Server.
 * Access Network State - See Internet permission.
 
-**Note:** This app makes use of BugSense for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  This is implemented as part of 0.8.0.  Learn more about [BugSense](https://github.com/bugsense/bugsense-android).
+**Note:** This app makes use of BugSense for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  Learn more about [BugSense](https://github.com/bugsense/bugsense-android).
+
+0.8.1 Available
+====
+
+This is a bug fix release to address a couple force closes.
+
+Download: http://kingargyle.github.com/googletv/serenity/alpha/Serenity-0.8.1.apk
+
+* Fix force close while browsing tv shows without a genre.
+* Fix force close caused by trying to update the progress metadata while in an illegal play back state.
+* Fix keep screen on issue on Tablets.  Screen should now stay on while video is being played with internal player.
 
 0.8.0 Available
 ====
