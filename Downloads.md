@@ -20,6 +20,8 @@ The app requires the following permissions:
 
 This is a bug fix release to address a couple force closes.
 
+**Known Issue:** If your plex media server has no Movie or TV Show libraries defined, Serenity will Force Close.  This will be fixed in **0.9.0**.  Currently Serenity only supports Movie and TV Show play back. No Channel, Music, or Photo viewing.
+
 Download: http://kingargyle.github.com/googletv/serenity/alpha/Serenity-0.8.1.apk
 
 * Fix force close while browsing tv shows without a genre.
