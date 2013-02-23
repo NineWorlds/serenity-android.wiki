@@ -19,6 +19,19 @@ The app requires the following permissions:
 
 **Note:** This app makes use of BugSense for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  Learn more about [BugSense](https://github.com/bugsense/bugsense-android).
 
+0.9.0 Available
+====
+
+Download: http://kingargyle.github.com/googletv/serenity/alpha/Serenity-0.9.0.apk
+
+* Refactor Movie/Episode Browser screen to better display Directors, Genres, Writers, etc.
+* Add ability to Filter by Categories for TV Shows.
+  *  There is a known issue with filtering by Years.  Plex returns years even though it may not return any content for those years.  We are checking with plex developers on this issue.
+  * Episode specific filtering is not implemented yet.  Plex likes to mix the results.
+* Fix a couple for close issues where there are no Libraries defined.  Users must add at least one
+library.  Currently Serenity does not support Plex Channel Plugins.
+
+
 0.8.1 Available
 ====
 
