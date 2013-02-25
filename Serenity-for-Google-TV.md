@@ -79,6 +79,9 @@ You can also use the Internal player which provides additional On Screen Display
 Reporting Bugs:
 ---
 
+**Note:** If you are not seeing videos, please also check your Plex Media Server's Authorized network settings.
+* In the plex media server settings: show advanced settings, network. And then under "List of networks that are allowed without auth" make sure your local network has the netmask spelled out explicitly  For example, 192.168.1.0/255.255.255.0 instead of 192.168.1.0/24 - the later does not work, the former does.﻿
+
 *You need to know your plex media server's local ip address*.   Serenity uses this to access the server and if it is wrong, the only menu item that will show will be the Settings menu.   To test that you have the correct IP address, you can open the Plex Media Server's web application in your browser.  If your ip address was 192.168.0.108 for example, you can access the web application by entering the following url:
 
 http://192.168.0.108:32400/web
