@@ -19,6 +19,18 @@ The app requires the following permissions:
 
 **Note:** This app makes use of BugSense for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  Learn more about [BugSense](https://github.com/bugsense/bugsense-android).
 
+0.9.1 Available
+====
+
+Download: http://kingargyle.github.com/googletv/serenity/alpha/Serenity-0.9.1.apk
+
+This is a minor bug fix release that seemed to affect less than 1% of the users.
+
+* Issue #30: Handle Poster or Background image being null.
+* Issue #31: Make sure to check that the media player is in a valid state 
+
+You only need to update if you were experiencing force closes in the Player or Browser.
+
 0.9.0 Available
 ====
 
