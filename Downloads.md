@@ -17,7 +17,26 @@ The app requires the following permissions:
 * Write to External Storage - For caching of downloaded images from the Plex Media Server.
 * Access Network State - See Internet permission.
 
-**Note:** This app makes use of BugSense for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  Learn more about [BugSense](https://github.com/bugsense/bugsense-android).
+**Note:** This app makes use of Google Analytics Mobile for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.
+
+0.10.0 Available
+====
+
+**Note**: Due to package naming changes you are recommended to uninstall the prior version.  Depending on how many cached images you have this can take a while.  After uninstalling, you can install this version.
+
+Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-0.10.0.apk
+
+Features and Improvements:
+* Discover Plex Media Servers on the local network. This relies on the DLNA option being enabled on the plex media server.  A new preference setting is available to select the Media server to connect too.
+* Packages have been renamed so you should Uninstall prior Serenity applications so you don't end up with duplicate options in your application launcher.
+* Long press on a Movie poster to be able to Toggle Watched and Unwatched status.  Note for Vizio CoStar users there is a bug with the Costar Remote where it sends the wrong KeyCode, you can move the mouse pointer over the poster, and then hold down the "-" key on the front of the remote to get the menu option.   Other devices and remote ip controls should work correctly.
+* Tablets - Add basic support to use Able Remote as a second screen device.  If you long press the poster, you should get an option to "Play on TV" if you have able remote installed.  The only player that currently works is the aVia Media Player.   Neither Serenity or ViMu seem to respond to the url intent that is passed.  Chrome might work as well depending on video being sent.
+* After a video is played and returning to the browser screen, the watched status is updated on the screen.
+* User Requested - Increased legibility for Drop Down menus and all screens.  Font sizes have been increased due to user feedback.
+* Adds enhanced support for ViMu and MX Player external players.  ViMu enforces direct play of the files, MX Player enforces hardware decoding.  Both players now get sent and display the title of the video being played.
+* User Requested - Support for Season and Episode numbers in Summary screens when browsing.  This requires that your TV Shows have this in their file names in the format of SxxExx.  If there are other formats that need to be supported please comment below or open an enhancement request.
+* User Requested - Display Data originally Aired when browsing episodes.  
+
 
 0.9.1 Available
 ====
