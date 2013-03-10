@@ -25,6 +25,23 @@ The app requires the following permissions:
 
 **Note:** This app makes use of Google Analytics Mobile for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.
 
+0.11.0 Available
+====
+
+Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-0.11.0.apk
+
+Features and Improvements:
+* Ability to Search for Movies.  Press the Search button or select the Search menu option.  On Vizio Co-Stars the search button will bring up the in app search dialog, other devices may only bring up the Global, it is device dependent on how this is implemented.
+ * Search Suggestions are provided based on last keywords searched.
+ * Only movie titles are searched.
+ * Items that match the search criteria are shown in the Movie Browser.
+* Changed movie background image.  Image curtesy of the MediaRedux skin from xbmc.
+* Episode Filtering now available.   Episodes filter takes you directly to the episode browser.
+* Download movies and episodes to external storage device.  Use an external player to play them back.  Access this option by long pressing a movie or episode poster image.  Items are downloaded in background so you can continue to use the app, you will be notified when downloads are complete.
+* Ability to select where download videos are stored.  This uses external storage and starts at the root, this is device dependent on how it defines external storage.
+* Implement HttpResponseCache to help cache some requests.  May help with performance on large video collections.   Cache is 10meg and uses external storage.
+
+
 0.10.0 Available
 ====
 
