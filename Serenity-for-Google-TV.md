@@ -71,6 +71,8 @@ Transcoding of videos is currently not supported.  While there is an enhancement
 
 Where subtitles need to be transcoded, there are plans to natively support subtitles within the app so transcoding will not be necessary for this.  If you can, it is suggested to re-encode the video currently to burn in the subtitles.  Applications such as Handbrake can help with the re-encoding process.
 
+If you need to have AC3 or DTS, you may want to look at using a container format such as MKV which supports multiple audio tracks.  Make the first audio track encoded with AAC, and have the second audio track as passthru of AC3 or DTS.  This will increase slightly the stored size of your files, but it allows for direct play of the content in serenity without transcoding.
+
 <a name="recommendedapps"/>
 Recommended companion apps:
 ----
