@@ -1,8 +1,8 @@
 <img src="https://lh3.googleusercontent.com/-lHejTikqvz4/URvZGfEGojI/AAAAAAAADtM/YnxXIVoBye8/s331/serenity_logo2.png" alt="Serenity for Google TV" align="right" width="250" height="250" style="margin-right:10px;" /> **Welcome to the Serenity for Google TV wiki!**
 
-*Serenity for Google TV* is a [Plex Media Server](http://www.plexapp.com/) client.  It is an alternative Google TV or Android tablet application for browsing and playing content served by a plex media server.   This is very much still in development and currently only Direct Play of video content is supported.   Transcoding support may be offered at a later date.   This is an open source project so the code is freely available and can be forked and modified.  Contributions are always welcome from the community.
+*Serenity for Google TV* is a [Plex Media Server](http://www.plexapp.com/) client.  It is an alternative Google TV or Android tablet application for browsing and playing content served by a plex media server.   This is very much still in development and currently only Direct Play of video content is supported.   Transcoding is not supported.   This is an open source project so the source code is freely available and can be forked and modified.  Contributions are always welcome from the community.
 
-This is optimized for home use with a large screen TV, as of 0.7.1 it will run on a tablet/phone but it is not optimized for those devices.
+This is optimized for home use with a large screen TV or a tablet.  It may run on phones but is not optimized for the smaller screens.
 
 View the [[ScreenShots]] of the app to see what you can expect.
 
@@ -46,7 +46,7 @@ The app provides access to your Plex Media Server data that is served locally.  
 * Optimized for 720p or larger video resolutions. 
 * Movie Browsing - Browse your existing content.
 * TV Show/Series Browsing - Browse your TV/Show and Series.
-* Category and Secondary Category filters for Movies
+* Category and Secondary Category filters for Movies and TV Shows
 * Ability to use an External player if you have one you particularly like.  
   * External players are recommended for use with Tablets as codec availability is better.
 * Internal Video player that makes use of Plex Media Server metadata for playback.
@@ -60,8 +60,15 @@ The app provides access to your Plex Media Server data that is served locally.  
 * Preference setting to use the Plex Media Server calculated aspect ratio for playback.
 * Movie/TV Show watched/unwatched count.
 * Filter browsing views by Recently Added, Recently Viewed, Unwatched, On Deck, and much more.
+* Downloadd videos to external storage to be played with an external media player.
+* In app search for Movies.  Usefull if you have a large movie collection.
 
-Transcoding of videos is currently not supported.  While this is planned for future versions there is no current time frame for this support.  In many cases if an external player is used on Tablets, transcoding of local media is not necessary.   In many cases for Google TV, content can be played directly, only in limited cases like the Vizio Costar and Dolby Digital and DTS would transcoding be useful if an AV receiver or sound bar that supports those formats is not in use.
+Why no transcoding support?
+====
+
+Transcoding of videos is currently not supported.  While there is an enhancement request for this, no timeframe is set to support this.  In many cases if an external player is used on Tablets, transcoding of local media is not necessary.   In many cases for Google TV, content can be played directly, only in limited cases like the Vizio Costar and Dolby Digital and DTS would transcoding be useful if an AV receiver or sound bar that supports those formats is not in use.
+
+Where subtitles need to be transcoded, there are plans to natively support subtitles within the app so transcoding will not be necessary for this.  If you can, it is suggested to re-encode the video currently to burn in the subtitles.  Applications such as Handbrake can help with the re-encoding process.
 
 <a name="recommendedapps"/>
 Recommended companion apps:
