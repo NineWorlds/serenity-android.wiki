@@ -32,6 +32,7 @@ Compatibility:
 * Android 3.2 or higher for tablets
 * Test with the following devices:  Logitech Revue, LG, Vizio Costar, and Sony GTV devices.  Others should work as well.
 * Nexus 7 running Android 4.2.1
+* Android Internet TV devices running Ice Cream Sandwich or higher.
 * Tested with Plex Media Server 0.9.7.11, 0.9.7.7, 0.9.7.3.  Reports that 0.9.6.9 should work, other versions we need help from the community to debug.
 
 **Note that some users are reporting issues when trying to install after downloading using the Google TV internal chrome web browser.  Try downloading from a PC and using FTP or a usb stick to put the apk on the device.  Then use an app like ES File Explorer to install the APK.**
