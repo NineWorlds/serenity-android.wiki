@@ -6,7 +6,13 @@ Consider Donating to help fund further development.  A portion of all donations 
 
 Serenity is a Plex Media Server client for Google TV and Android Tablets. 
 
-This project is currently not in the google play store, but can be downloaded on to your device and installed manually.  Please make sure you have "Allow Unknown sources checked" in your devices settings.  This application is best optimized for 7inch or larger screens, and is ideally used on a Google TV device.
+This project will be in the google play store.  It will retail for $1.99, but for those that want to test drive the app before purchase, or for whatever reason can't purchase the app from the play store.  You can download it here and install it manually.  No need pirate it as you have a free option to get the exact same app.  For those that want to make enhancements, the source code is available and you can build it yourself.
+
+If downloading and installing manually, please make sure you have "Allow Unknown sources checked" in your devices settings.  
+
+This application is best optimized for 7inch or larger screens, and is ideally used on a Google TV device.
+
+If you don't purchase from the play store, consider a donation to help fund further development.
 
 Plex Media Server Permissions
 ----
@@ -23,7 +29,7 @@ The app requires the following permissions:
 * Write to External Storage - For caching of downloaded images from the Plex Media Server.
 * Access Network State - See Internet permission.
 
-**Note:** This app makes use of Google Analytics Mobile for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.
+**Note:** This app makes use of Google Analytics Mobile for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  We do not share this information with others.
 
 0.11.0 Available
 ====
