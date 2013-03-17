@@ -31,6 +31,20 @@ The app requires the following permissions:
 
 **Note:** This app makes use of Google Analytics Mobile for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  We do not share this information with others.
 
+1.0.0-Beta1 Available
+====
+
+This version is functionally complete to version 1.0.0 that will be in the play store.  
+
+Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.0.0-Beta1.apk
+
+Features and Improvements:
+* Improved Image Caching and performance of browing media throughout the application.
+* Added About Dialog
+* Fix bug with blue background on poster images.
+
+Target date for release is March 20, 2013, so a short beta period.
+
 0.11.0 Available
 ====
 
