@@ -6,7 +6,7 @@ This is optimized for home use with a large screen TV or a tablet.  It may run o
 
 View the [[ScreenShots]] of the app to see what you can expect.
 
-**Note:** The free version here is signed with a different certificate than the one in the google play store. If you want to install the version from the play store, uninstall the sideloaded version first.  The apps are the same, just signed with different keys, and you get automatic updates from the play store.
+**Note:** The free version here is signed with a different certificate than the one in the google play store. If you want to install the version from the play store, uninstall the sideloaded version first.  The apps are the same, just signed with different keys, and you get automatic updates from the play store.  Play store versions up fund future development.  Or consider donating.
 
 
 ##### Table of Contents
