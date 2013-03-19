@@ -13,7 +13,7 @@ View the [[ScreenShots]] of the app to see what you can expect.
 * [Compatibility](#compatibility)
 * [Features](#features)
 * [Recommended Apps](#recommendedapps)
-* [[Downloads]] - Get the App.
+* [[Downloads]] or [Install from Google Play](https://play.google.com/store/apps/details?id=us.nineworlds.serenity).
 * [Bug Report](#bugreports)
 * [Donations](#donations)
 
