@@ -6,6 +6,11 @@ This is optimized for home use with a large screen TV or a tablet.  It may run o
 
 View the [[ScreenShots]] of the app to see what you can expect.
 
+<a href="https://play.google.com/store/apps/details?id=us.nineworlds.serenity">
+  <img alt="Get it on Google Play"
+       src="https://developer.android.com/images/brand/en_generic_rgb_wo_45.png" />
+</a>
+
 **Note:** The free version here is signed with a different certificate than the one in the google play store. If you want to install the version from the play store, uninstall the sideloaded version first.  The apps are the same, just signed with different keys, and you get automatic updates from the play store.  Play store versions up fund future development.  Or consider donating.
 
 
