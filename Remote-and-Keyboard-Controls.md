@@ -1,8 +1,5 @@
 The following are the current Remote and Keyboard short cuts supported by Serenity as of version 1.0.3.
 
-Remote
-====
-
 General
 -----
 * D-PAD - move left,right,up,down through screens.
