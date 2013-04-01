@@ -14,10 +14,53 @@ General
 Video Playback
 ----
 
-* INFO - Show/Hide on screen Display.
-* Pause - Pause/Play video
-* Play - Play Video
-* Skip Forward - Skip forward 10 seconds into the video
-* Skip Back - Skip back 10 seconds.
-* Stop - Pause the video
-* Back - exit the currently playing video and return to the prior screen.
+<table>
+  <tr>
+     <th>Action</th>
+     <th>Remote</th>
+     <th>Keyboard</th>
+     <th>Description</th>
+  </tr>
+  <tr>
+    <td>Exit/Back</td>
+    <td>Back</td>
+    <td>ESC</td>
+    <td>Return to prior screen or leave application</td>
+  </tr>
+  <tr>
+    <td>On Screen Display</td>
+    <td>INFO</td>
+    <td>I</td>
+    <td>Show/Hide on screen Display</td>
+  </tr>
+  <tr>
+    <td>Pause</td>
+    <td>Pause</td>
+    <td>P or Space Bar</td>
+    <td>Pause video</td>
+  </tr>
+  <tr>
+    <td>Play</td>
+    <td>Play</td>
+    <td>P or Space Bar</td>
+    <td>Resume or Play video</td>
+  </tr>
+  <tr>
+    <td>Skip Forward</td>
+    <td>FF</td>
+    <td>F</td>
+    <td>Skip Forward 10 seconds</td>
+  </tr>
+  <tr>
+    <td>Skip Backward 10 seconds</td>
+    <td>REW</td>
+    <td>R</td>
+    <td>Skip Backward 10 seconds</td>
+  </tr>
+  <tr>
+    <td>Stop</td>
+    <td>Stop</td>
+    <td>S</td>
+    <td>Stop/Pause the current playing video</td>
+  </tr>
+</table>
