@@ -66,7 +66,7 @@ General
   <tr>
     <td>Context Menu</td>
     <td>Long Press</td>
-    <td>N/A</td>
+    <td>C</td>
     <td>Brings up the Context menu for the currently focused item if any.</td>
   </tr>
 </table>
