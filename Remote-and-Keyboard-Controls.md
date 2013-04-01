@@ -52,12 +52,6 @@ General
     <td>Clicks/Selects the currently focused item.</td>
   </tr>
   <tr>
-    <td>Select</td>
-    <td>D-PAD OK</td>
-    <td>Enter</td>
-    <td>Clicks/Selects the currently focused item.</td>
-  </tr>
-  <tr>
     <td>Search</td>
     <td>Search</td>
     <td>N/A</td>
