@@ -1,4 +1,4 @@
-The following are the current Remote and Keyboard short cuts supported by Serenity as of version 1.0.3.
+The following are the current Remote and Keyboard short cuts supported by Serenity as of version 1.1.0-M1.
 
 General
 -----
