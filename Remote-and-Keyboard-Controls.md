@@ -72,7 +72,7 @@ General
   <tr>
     <td>Page Backwards</td>
     <td>REW or Previous Key</td>
-    <td>B</td>
+    <td>R</td>
     <td>Moves backward through a Movie/Episode list 10 items at a time.</td>
   </tr>
 </table>
