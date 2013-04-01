@@ -2,11 +2,74 @@ The following are the current Remote and Keyboard short cuts supported by Sereni
 
 General
 -----
-* D-PAD - move left,right,up,down through screens.
-* Center D-Pad/OK - Select/Play the current item.
-* Long Press - bring up context menu for the item.
-* Search - Bring up the search dialog to search for movies.
-
+<table>
+  <tr>
+     <th>Action</th>
+     <th>Remote</th>
+     <th>Keyboard</th>
+     <th>Description</th>
+  </tr>
+  <tr>
+    <td>Exit/Back</td>
+    <td>Back</td>
+    <td>ESC</td>
+    <td>Return to prior screen or leave application</td>
+  </tr>
+  <tr>
+    <td>Left</td>
+    <td>D-PAD Left</td>
+    <td>Left Arrow</td>
+    <td>Navigate Left</td>
+  </tr>
+  <tr>
+    <td>Right</td>
+    <td>D-PAD Right</td>
+    <td>Right Arrow</td>
+    <td>Navigate Right</td>
+  </tr>
+  <tr>
+    <td>Up</td>
+    <td>D-PAD Up</td>
+    <td>Up Arrow</td>
+    <td>Navigate Up</td>
+  </tr>
+  <tr>
+    <td>Up</td>
+    <td>D-PAD Up</td>
+    <td>Up Arrow</td>
+    <td>Navigate Up</td>
+  </tr>
+  <tr>
+    <td>Down</td>
+    <td>D-PAD Down</td>
+    <td>Down Arrow</td>
+    <td>Navigate Down</td>
+  </tr>
+  <tr>
+    <td>Select</td>
+    <td>D-PAD OK</td>
+    <td>Enter</td>
+    <td>Clicks/Selects the currently focused item.</td>
+  </tr>
+  <tr>
+    <td>Select</td>
+    <td>D-PAD OK</td>
+    <td>Enter</td>
+    <td>Clicks/Selects the currently focused item.</td>
+  </tr>
+  <tr>
+    <td>Search</td>
+    <td>Search</td>
+    <td>N/A</td>
+    <td>Brings up the Search Dialog for Movies</td>
+  </tr>
+  <tr>
+    <td>Context Menu</td>
+    <td>Long Press</td>
+    <td>N/A</td>
+    <td>Brings up the Context menu for the currently focused item if any.</td>
+  </tr>
+</table>
 
 Video Playback
 ----
