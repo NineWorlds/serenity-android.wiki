@@ -34,12 +34,6 @@ General
     <td>Navigate Up</td>
   </tr>
   <tr>
-    <td>Up</td>
-    <td>D-PAD Up</td>
-    <td>Up Arrow</td>
-    <td>Navigate Up</td>
-  </tr>
-  <tr>
     <td>Down</td>
     <td>D-PAD Down</td>
     <td>Down Arrow</td>
