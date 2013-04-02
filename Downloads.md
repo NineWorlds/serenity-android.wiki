@@ -47,7 +47,7 @@ Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.1.0
 
 Features and Improvements:
 * Display show titles along with episode titles on TV Shows Recently Aired, Recently Viewed, and On Deck.
-* Added enhanced keyboard short cuts and remote navigation options.  See [Remote and Keyboard Controls] for a list of the shortcuts.
+* Added enhanced keyboard short cuts and remote navigation options.  See [[Remote and Keyboard Controls]] for a list of the shortcuts.
 * Add Content Rating for TV Shows
 * Increase infographic image size for 1080p displays.
 * The OSD display is now navigable with the D-PAD.  All controls can be accessed with the remote.
