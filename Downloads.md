@@ -38,6 +38,21 @@ The app requires the following permissions:
 
 **Note:** This app makes use of Google Analytics Mobile for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  We do not share this information with others.
 
+1.1.0-M2 Available
+====
+
+This is a development snapshot of the 1.1.0 series.  If you want to test this version and have previously purchased Serenity from the Google Play Store, you will need to uninstall that version and install this version as the certificates that the app is signed with is not compatible.  When the app is released to the play store it will be signed with the release certificate and automatic updates will work.
+
+Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.1.0-M2.apk
+
+Features and Improvements:
+* Playback Subtitles if they are available on both internal and external players.  Only SRT subtitles are suported.  See [Plex Nine Subtitles](http://wiki.plexapp.com/index.php/PlexNine_PMS_Subtitles) for naming format information.
+* New video tutorial help option from the main menu.  Press the menu button on your remote to access the tutorial.
+* Download manager service has been replaced with a version that can support files larger than 2GB.
+* Music and Photo menu items shouldn't display any longer.  These will be added back once support is added for these items.
+* Library Names that can not be completely displayed will now scroll Marquee style once selected.
+* 
+
 1.1.0-M1 Available
 ====
 
