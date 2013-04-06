@@ -51,7 +51,6 @@ Features and Improvements:
 * Download manager service has been replaced with a version that can support files larger than 2GB.
 * Music and Photo menu items shouldn't display any longer.  These will be added back once support is added for these items.
 * Library Names that can not be completely displayed will now scroll Marquee style once selected.
-* 
 
 1.1.0-M1 Available
 ====
