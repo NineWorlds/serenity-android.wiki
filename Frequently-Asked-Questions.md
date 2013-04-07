@@ -1,5 +1,5 @@
 MyPlex Support
-=====
+----
 See our [[MyPlex]] support page for getting Serenity and MyPlex configurations to play nicely.
 
 Subtitles
