@@ -2,6 +2,13 @@ MyPlex Support
 ----
 See our [[MyPlex]] support page for getting Serenity and MyPlex configurations to play nicely.
 
+Keyboard and Remote Controls
+=====
+
+1. What are the available Keyboard/Remote Controls for Serenity.
+
+There are several, and they can be found on the [[Remote-and-Keyboard-Controls]] page.
+
 Subtitles
 ====
 
