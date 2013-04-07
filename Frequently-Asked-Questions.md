@@ -19,3 +19,6 @@ Make sure you have followed the naming rules from the [Plex Nine Subtitles] supp
 
 Currently only SubRip fortmats are supported.  If you have a SubRip (SRT) formatted subtitle and it is not displaying in the internal player, we need a copy of that file for testing purposes. Please click the Issues link above and create a new issue. Info should contain where the subtitle can be found that is causing the problem.
 
+**4. There are three entries in the drop down list box but I only have one srt with the movie.**
+
+This is a Plex Media Server metadata issue.  At one time you had another subtitle under a different name. Then either deleted one of the subtitles that didn't have a language code, or added a new one that does have a language code.  The only way we have found to fix this, is to remove the movie and subtitle, run a rescan, and then add them back to the plex, and rescan again.  Please report this issue to Plex so they can fix it on the server side.
