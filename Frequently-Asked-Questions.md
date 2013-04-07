@@ -1,7 +1,7 @@
-
 MyPlex
 ====
 
+See our [[MyPlex]] support page for getting Serenity and MyPlex configurations to play nicely.
 
 Subtitles
 ====
@@ -15,3 +15,8 @@ If you Plex Media Server has been running a long time between reboots, you can t
 **2. The language for the subtitle is displaying as Unknown in the drop down box.**
 
 Make sure you have followed the naming rules from the [Plex Nine Subtitles] support page.  There is a very specific format that needs to occur for the language of the subtitle to be picked up.
+
+**3. What subitle formats are supported.**
+
+Currently only SubRip fortmats are supported.  If you have a SubRip (SRT) formatted subtitle and it is not displaying in the internal player, we need a copy of that file for testing purposes. Please click the Issues link above and create a new issue. Info should contain where the subtitle can be found that is causing the problem.
+
