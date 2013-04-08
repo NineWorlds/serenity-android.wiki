@@ -33,3 +33,5 @@ This is a Plex Media Server metadata issue.  At one time you had another subtitl
 **5. I have an MKV/MP4 with embedded subtitle tracks, but they aren't displaying. How can I get them to playback.**
 
 Serenity only supports the use of SRT external subtitles.  However, you can extract the subtitles from MKV and MP4 containers to an external SRT file.  Once they are extracted, and the files named to follow the Plex Media Server naming conventions, plex will detect them and play them back.  See [How to extract subtitles](http://superuser.com/questions/393762/how-to-extract-subtitles-from-mp4-and-mkv-movies) for more information.
+
+Another option for Google TV is to use the external player [ViMu](https://play.google.com/store/apps/details?id=net.gtvbox.videoplayer), which has some limited support for subtitles embedded in MKVs.
