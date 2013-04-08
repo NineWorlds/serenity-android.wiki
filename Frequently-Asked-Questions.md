@@ -29,3 +29,7 @@ Currently only SubRip fortmats are supported.  If you have a SubRip (SRT) format
 **4. There are three entries in the drop down list box but I only have one srt with the movie.**
 
 This is a Plex Media Server metadata issue.  At one time you had another subtitle under a different name. Then either deleted one of the subtitles that didn't have a language code, or added a new one that does have a language code.  The only way we have found to fix this, is to remove the movie and subtitle, run a rescan, and then add them back to the plex, and rescan again.  Please report this issue to Plex so they can fix it on the server side.
+
+**5. I have an MKV/MP4 with embedded subtitle tracks, but they aren't displaying. How can I get them to playback.**
+
+Serenity only supports the use of SRT external subtitles.  However, you can extract the subtitles from MKV and MP4 containers to an external SRT file.  Once they are extracted, and the files named to follow the Plex Media Server naming conventions, plex will detect them and play them back.  See [How to extract subtitles](http://superuser.com/questions/393762/how-to-extract-subtitles-from-mp4-and-mkv-movies) for more information.
