@@ -14,15 +14,15 @@ Subtitles
 
 **1. Some subtitles are missing for tv shows or movies.**
 
-There are times when the Plex Media Server can take as much as 20 seconds to return the complete metadata for a video.  If this happens it will delay the showing of the Subtitle selection box.  If this happens to you please report the issue along with Plex Media Server log files (you plex media server should be in debug mode), to our project web site so we can forward the logs onto the Plex developers.   This is not an issue with Serenity but with the backend server, and the developer's need the files.
+There are times when the Plex Media Server can take as much as 20 seconds to return the complete metadata for a video.  If this happens it will delay the showing of the Subtitle selection box.  If this happens to you please report the issue along with Plex Media Server log files (you plex media server should be in debug mode), to our project web site so we can forward the logs onto the Plex developers.   This is not an issue with Serenity but with the backend server, and the developer's need the files.  The underlying issue is that Plex checks the last time the metadata was requested when accessing detailed information about a show or movie. If it thinks it needs to run a metadata scan on the data to obtain the latest information, it will run the Plex media scanners.  Unfortunately this can take up to 20 seconds at times for this to run and data requested for subtitle streams to be returned.   If the scanner doesn't need to run you should see the data immediately.   This has been reported to the Plex deverlopers, but as of this writing there is no update on if this will be addressed.
 
-If you Plex Media Server has been running a long time between reboots, you can try restarting your Plex Media Server service.  This in many cases seems to fix the issue with the subtitle retrieval times.
+If your Plex Media Server has been running a long time between reboots, you can try restarting your Plex Media Server service.  This in many cases seems to fix the issue with the subtitle retrieval times.
 
 **2. The language for the subtitle is displaying as Unknown in the drop down box.**
 
 Make sure you have followed the naming rules from the [Plex Nine Subtitles] support page.  There is a very specific format that needs to occur for the language of the subtitle to be picked up.
 
-**3. What subitle formats are supported.**
+**3. What subtitle formats are supported.**
 
 Currently only SubRip fortmats are supported.  If you have a SubRip (SRT) formatted subtitle and it is not displaying in the internal player, we need a copy of that file for testing purposes. Please click the Issues link above and create a new issue. Info should contain where the subtitle can be found that is causing the problem.
 
