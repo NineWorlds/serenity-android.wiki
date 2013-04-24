@@ -38,6 +38,21 @@ The app requires the following permissions:
 
 **Note:** This app makes use of Google Analytics Mobile for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  We do not share this information with others.
 
+1.2.0-M1 Available
+====
+This is a development snapshot of the 1.1.0 series.  If you want to test this version and have previously purchased Serenity from the Google Play Store, you will need to uninstall that version and install this version as the certificates that the app is signed with is not compatible.  When the app is released to the play store it will be signed with the release certificate and automatic updates will work.
+
+Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.2.0-M1.apk
+
+Features and Improvements:
+* Add Grid View for Movie browsing.  Ideal for those with large video collections.
+* Grid View supports Channel Up/Channel Down (Page Up/Page Down) for scrolling a page at a time.  SHIFT Space and Space do the same thing on the keyboard.
+* Set Category filter preference.
+* Preference for Poster view for TV Shows instead of Banners.
+* Support for SSA/ASS subtitles for internal player.
+* Support for MX Player's view offset.  Will update the plex view offset after returning from MX Player.
+* Add Studio infographic for Movie and TV Shows.
+
 1.1.0-M2 Available
 ====
 
