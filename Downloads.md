@@ -38,6 +38,21 @@ The app requires the following permissions:
 
 **Note:** This app makes use of Google Analytics Mobile for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  We do not share this information with others.
 
+1.3.0-M3 Available
+====
+This is a development snapshot of the 1.3.0 series.  If you want to test this version and have previously purchased Serenity from the Google Play Store, you will need to uninstall that version and install this version as the certificates that the app is signed with is not compatible.  When the app is released to the play store it will be signed with the release certificate and automatic updates will work.
+
+Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.3.0-M3.apk
+
+Features and Improvements:
+
+* Implement ability to play individual tracks in an Album.
+* Tablets now have better scrolling performance for the movies, tv shows, and music library.
+* Improve performance when rendering background images across devices.
+
+This version provides very basic playback support for the Tracks within an album.   The underlying code will be changing and more features will be added in 1.3.0-M4.  The program will only play what is natively supported by your device.  No transcoding of the audio is done.
+
+
 1.3.0-M2 Available
 ====
 This is a development snapshot of the 1.3.0 series.  If you want to test this version and have previously purchased Serenity from the Google Play Store, you will need to uninstall that version and install this version as the certificates that the app is signed with is not compatible.  When the app is released to the play store it will be signed with the release certificate and automatic updates will work.
