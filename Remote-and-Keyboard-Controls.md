@@ -1,4 +1,6 @@
-The following are the current Remote and Keyboard short cuts supported by Serenity as of version 1.1.0-M1.
+The following are the current Remote and Keyboard short cuts supported by Serenity as of version 1.2.4.
+
+* 1.3.0-M3 adds support for Channel Up and Channel Down keys for Gallery and Grid View navigation.
 
 General
 -----
