@@ -59,13 +59,13 @@ General
   </tr>
   <tr>
     <td>Page Forward</td>
-    <td>FF or Next Key</td>
+    <td>FF, Next Key, Channel Down</td>
     <td>F</td>
     <td>Moves forward through a Movie/Episode list 10 items at a time.</td>
   </tr>
   <tr>
     <td>Page Backwards</td>
-    <td>REW or Previous Key</td>
+    <td>REW, Previous Key, Channel Down</td>
     <td>R</td>
     <td>Moves backward through a Movie/Episode list 10 items at a time.</td>
   </tr>
