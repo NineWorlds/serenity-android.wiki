@@ -42,6 +42,22 @@ The app requires the following permissions:
 ====
 This is a development snapshot of the 1.3.0 series.  If you want to test this version and have previously purchased Serenity from the Google Play Store, you will need to uninstall that version and install this version as the certificates that the app is signed with is not compatible.  When the app is released to the play store it will be signed with the release certificate and automatic updates will work.
 
+Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.3.0-M4.apk
+
+Features and Improvements:
+
+* Play all tracks in an album.  Select a track, and when it ends it starts the next one.
+* Seeker Bar now works.
+* Respond to Remote buttons on Google TV and other keyboards for Play, pause, fast forward, Rewind during music playback.
+
+
+This version provides very basic playback support for the Tracks within an album.   The underlying code will be changing and more features will be added in 1.3.0-M4.  The program will only play what is natively supported by your device.  No transcoding of the audio is done.
+
+
+1.3.0-M3 Available
+====
+This is a development snapshot of the 1.3.0 series.  If you want to test this version and have previously purchased Serenity from the Google Play Store, you will need to uninstall that version and install this version as the certificates that the app is signed with is not compatible.  When the app is released to the play store it will be signed with the release certificate and automatic updates will work.
+
 Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.3.0-M3.apk
 
 Features and Improvements:
