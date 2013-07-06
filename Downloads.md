@@ -38,9 +38,24 @@ The app requires the following permissions:
 
 **Note:** This app makes use of Google Analytics Mobile for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  We do not share this information with others.
 
-1.3.0-M4 Available
+1.3.0-M5 Available
 ====
 This is a development snapshot of the 1.3.0 series.  If you want to test this version and have previously purchased Serenity from the Google Play Store, you will need to uninstall that version and install this version as the certificates that the app is signed with is not compatible.  When the app is released to the play store it will be signed with the release certificate and automatic updates will work.
+
+Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.3.0-M5.apk
+
+Features and Improvements:
+
+* Ability to Play tracks randomly from an album.
+* Skip Tracks (forward and backwards)
+* Remote response for skipping tracks
+* Ability to have Serenity choose and play subtitles automatically.
+* New context menu for Episodes to allow quick navigation back to a particular season. Enabled during OnDeck, Recently Added, and Recently Viewed Episodes filters.  Long press the episode.
+
+This is considered a release candidate and has all functionality that the final release for 1.3.0 will contain.  Only major bug reports will prevent the release of 1.3.0.
+
+1.3.0-M4 Available
+====
 
 Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.3.0-M4.apk
 
@@ -56,7 +71,6 @@ This version provides very basic playback support for the Tracks within an album
 
 1.3.0-M3 Available
 ====
-This is a development snapshot of the 1.3.0 series.  If you want to test this version and have previously purchased Serenity from the Google Play Store, you will need to uninstall that version and install this version as the certificates that the app is signed with is not compatible.  When the app is released to the play store it will be signed with the release certificate and automatic updates will work.
 
 Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.3.0-M3.apk
 
@@ -71,7 +85,6 @@ This version provides very basic playback support for the Tracks within an album
 
 1.3.0-M2 Available
 ====
-This is a development snapshot of the 1.3.0 series.  If you want to test this version and have previously purchased Serenity from the Google Play Store, you will need to uninstall that version and install this version as the certificates that the app is signed with is not compatible.  When the app is released to the play store it will be signed with the release certificate and automatic updates will work.
 
 Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.3.0-M2.apk
 
@@ -84,7 +97,6 @@ This is just a minor fix.  If you don't have the above problems no need to downl
 
 1.3.0-M1 Available
 ====
-This is a development snapshot of the 1.3.0 series.  If you want to test this version and have previously purchased Serenity from the Google Play Store, you will need to uninstall that version and install this version as the certificates that the app is signed with is not compatible.  When the app is released to the play store it will be signed with the release certificate and automatic updates will work.
 
 Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.3.0-M1.apk
 
