@@ -48,6 +48,7 @@ Features and Improvements:
 * Enable scrolling animations for Google TV devices when browsing Movies and TV Shows in detail view.
 * Resume offset displayed when dialog prompts for resume of playback. (1.3.2)
 * General UI clean ups and more holo theme incorporation (1.3.2)
+* Fix for TV Shows with no ratings causing Force Close (1.3.1)
 
 
 1.3.0-M5 Available
