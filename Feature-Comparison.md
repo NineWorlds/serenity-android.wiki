@@ -1,4 +1,4 @@
-Here is a brief comparison betwen what is supported by Plex for Android and Serenity for Android.
+Here is a brief comparison betwen what is supported by Plex for Android and Serenity for Android.  This is accurate as of Plex for Android 3.1.2.37 and Serenity for Android 1.3.2.
 
 <table>
    
