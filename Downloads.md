@@ -42,6 +42,20 @@ The app requires the following permissions:
 ====
 This is a development snapshot of the 1.3.0 series.  If you want to test this version and have previously purchased Serenity from the Google Play Store, you will need to uninstall that version and install this version as the certificates that the app is signed with is not compatible.  When the app is released to the play store it will be signed with the release certificate and automatic updates will work.
 
+Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.3.3-M2.apk
+
+Features and Improvements:
+* Preference setting to toggle Animations on and off
+* Fade In the background for the Main Menu items.
+* Fade In the background for fan art on Movies and TV Shows
+* Emphasise the Selected Poster better (shrink the other posters by 25%)
+
+All of these can be toggled through the preferences and only the Main Menu background animation is on by default.  All animations are user select-able, so if you find things slower, just turn off the animation.
+
+
+1.3.3-M1 Available
+====
+
 Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.3.3-M1.apk
 
 Features and Improvements:
