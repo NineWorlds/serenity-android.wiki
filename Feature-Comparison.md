@@ -90,12 +90,12 @@ Here is a brief comparison betwen what is supported by Plex for Android and Sere
 <tr>
    <td>Keyboard Optimizations</td>
    <td>Limited</td>
-   <td>|Yes - See the Keyboard Shortcuts page for complete listing</td>
+   <td>Yes - See the [Remote and Keyboard Controls] page for complete listing</td>
 </tr>
 <tr>
    <td>Remote Control Navigation Optimizations</td>
    <td>Limited</td>
-   <td>Yes - See the Keyboard Shortcuts page for complete listing</td>
+   <td>See the [Remote and Keyboard Controls] page for complete listing</td>
 </tr>
 <tr>
    <td>Chromecast Support</td>
