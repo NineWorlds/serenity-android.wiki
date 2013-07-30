@@ -85,7 +85,7 @@ Here is a brief comparison between what is supported by Plex for Android and Ser
 <tr>
    <td>Second Screen Support</td>
    <td>Yes - using Plex Remote protocol</td>
-   <td>Yes - using Able Remote and Google TV</td>
+   <td>Yes - using Able Remote and Google TV. Long press a movie or episode, select "Play on TV".</td>
 </tr>
 <tr>
    <td>Keyboard Optimizations</td>
