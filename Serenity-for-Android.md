@@ -22,7 +22,7 @@ You can follow the activity on our <a href="https://plus.google.com/100427843958
 * [[Contributing]]
 * [Compatibility](#compatibility)
 * [Features](#features)
-* [[Feature Comparison with Plex for Android]]
+* [[Feature Comparison]] with Plex for Android
 * [Recommended Apps](#recommendedapps)
 * [[Frequently Asked Questions]]
 * [[Downloads]] or [Install from Google Play](https://play.google.com/store/apps/details?id=us.nineworlds.serenity).
