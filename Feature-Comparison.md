@@ -80,7 +80,7 @@ Here is a brief comparison betwen what is supported by Plex for Android and Sere
 <tr>
    <td>Photo Support</td>
    <td>Yes</td>
-   <td>No - Netcast support is planned in the future</td>
+   <td>Planned</td>
 </tr>
 <tr>
    <td>Second Screen Support</td>
