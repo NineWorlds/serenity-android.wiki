@@ -70,7 +70,7 @@ Here is a brief comparison between what is supported by Plex for Android and Ser
 <tr>
    <td>Download Videos to Device</td>
    <td>Yes - Requires MyPlex and Plex Pass</td>
-   <td>Yes - No PlexPass required</td>
+   <td>Yes - No PlexPass required, Long Press movie or episode, select "Download to Device".</td>
 </tr>
 <tr>
    <td>Plex Channel Support</td>
