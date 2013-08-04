@@ -38,9 +38,17 @@ The app requires the following permissions:
 
 **Note:** This app makes use of Google Analytics Mobile for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  We do not share this information with others.
 
-1.3.3-M2 Available
+1.3.5-M1 Available
 ====
 This is a development snapshot of the 1.3.0 series.  If you want to test this version and have previously purchased Serenity from the Google Play Store, you will need to uninstall that version and install this version as the certificates that the app is signed with is not compatible.  When the app is released to the play store it will be signed with the release certificate and automatic updates will work.
+
+Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.3.5-M1.apk
+
+Features and Improvements:
+
+
+1.3.3-M2 Available
+====
 
 Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.3.3-M2.apk
 
@@ -205,201 +213,6 @@ Features and Improvements:
 * Fix bug with blue background on poster images.
 
 Target date for release is March 20, 2013, so a short beta period.
-
-0.11.0 Available
-====
-
-Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-0.11.0.apk
-
-Features and Improvements:
-* Ability to Search for Movies.  Press the Search button or select the Search menu option.  On Vizio Co-Stars the search button will bring up the in app search dialog, other devices may only bring up the Global, it is device dependent on how this is implemented.
- * Search Suggestions are provided based on last keywords searched.
- * Only movie titles are searched.
- * Items that match the search criteria are shown in the Movie Browser.
-* Changed movie background image.  Image curtesy of the MediaRedux skin from xbmc.
-* Episode Filtering now available.   Episodes filter takes you directly to the episode browser.
-* Download movies and episodes to external storage device.  Use an external player to play them back.  Access this option by long pressing a movie or episode poster image.  Items are downloaded in background so you can continue to use the app, you will be notified when downloads are complete.
-* Ability to select where download videos are stored.  This uses external storage and starts at the root, this is device dependent on how it defines external storage.
-* Implement HttpResponseCache to help cache some requests.  May help with performance on large video collections.   Cache is 10meg and uses external storage.
-
-
-0.10.0 Available
-====
-
-**Note**: Due to package naming changes you are recommended to uninstall the prior version.  Depending on how many cached images you have this can take a while.  After uninstalling, you can install this version.
-
-Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-0.10.0.apk
-
-Features and Improvements:
-* Discover Plex Media Servers on the local network. This relies on the DLNA option being enabled on the plex media server.  A new preference setting is available to select the Media server to connect too.
-* Packages have been renamed so you should Uninstall prior Serenity applications so you don't end up with duplicate options in your application launcher.
-* Long press on a Movie poster to be able to Toggle Watched and Unwatched status.  Note for Vizio CoStar users there is a bug with the Costar Remote where it sends the wrong KeyCode, you can move the mouse pointer over the poster, and then hold down the "-" key on the front of the remote to get the menu option.   Other devices and remote ip controls should work correctly.
-* Tablets - Add basic support to use Able Remote as a second screen device.  If you long press the poster, you should get an option to "Play on TV" if you have able remote installed.  The only player that currently works is the aVia Media Player.   Neither Serenity or ViMu seem to respond to the url intent that is passed.  Chrome might work as well depending on video being sent.
-* After a video is played and returning to the browser screen, the watched status is updated on the screen.
-* User Requested - Increased legibility for Drop Down menus and all screens.  Font sizes have been increased due to user feedback.
-* Adds enhanced support for ViMu and MX Player external players.  ViMu enforces direct play of the files, MX Player enforces hardware decoding.  Both players now get sent and display the title of the video being played.
-* User Requested - Support for Season and Episode numbers in Summary screens when browsing.  This requires that your TV Shows have this in their file names in the format of SxxExx.  If there are other formats that need to be supported please comment below or open an enhancement request.
-* User Requested - Display Data originally Aired when browsing episodes.  
-
-
-0.9.1 Available
-====
-
-Download: http://kingargyle.github.com/googletv/serenity/alpha/Serenity-0.9.1.apk
-
-This is a minor bug fix release that seemed to affect less than 1% of the users.
-
-* Issue #30: Handle Poster or Background image being null.
-* Issue #31: Make sure to check that the media player is in a valid state 
-
-You only need to update if you were experiencing force closes in the Player or Browser.
-
-0.9.0 Available
-====
-
-Download: http://kingargyle.github.com/googletv/serenity/alpha/Serenity-0.9.0.apk
-
-* Refactor Movie/Episode Browser screen to better display Directors, Genres, Writers, etc.
-* Add ability to Filter by Categories for TV Shows.
-  *  There is a known issue with filtering by Years.  Plex returns years even though it may not return any content for those years.  We are checking with plex developers on this issue.
-  * Episode specific filtering is not implemented yet.  Plex likes to mix the results.
-* Fix a couple for close issues where there are no Libraries defined.  Users must add at least one
-library.  Currently Serenity does not support Plex Channel Plugins.
-
-
-0.8.1 Available
-====
-
-This is a bug fix release to address a couple force closes.
-
-**Known Issue:** If your plex media server has no Movie or TV Show libraries defined, Serenity will Force Close.  This will be fixed in **0.9.0**.  Currently Serenity only supports Movie and TV Show play back. No Channel, Music, or Photo viewing.
-
-Download: http://kingargyle.github.com/googletv/serenity/alpha/Serenity-0.8.1.apk
-
-* Fix force close while browsing tv shows without a genre.
-* Fix force close caused by trying to update the progress metadata while in an illegal play back state.
-* Fix keep screen on issue on Tablets.  Screen should now stay on while video is being played with internal player.
-
-0.8.0 Available
-====
-
-Download: http://kingargyle.github.com/googletv/serenity/alpha/Serenity-0.8.0.apk
-
-* Respond to Stop key on remotes.
-* Force landscape mode for all activities.
-* OSD is shown when on touch event is fired on tablets.
-* Hide Status Bar on Tablets when playing move and OSD is not shown.
-* OSD responds to Tablet touch events.
-* Remove title bar of Progress bar for movie retrieval.
-* Set version name to 0.8.0.
-* Implement skip forward and skip backwards for Remote keys.  This skips in 10 seconds increments.
-* Refactor On Screen Display
-    * Moves title to the top of the screen.
-    * Removes on screen clock.
-    * Expands summary to fill entire width of the screen.
-    * Adds a poster of the movie/tv series playing to the bottom left
-    * Add basic info about the video being played (audio format, video format, etc).
-    * Make better use of available space.
-* Implemented Progress update of Plex Meta Data for currently playing video.
-* Resume or Restart video for previously played videos.
-* Update Watch status.
-* Network IO moved to background thread.
-* Progress Dialogs for video browser activities.
-
-
-0.7.1 Available
-====
-
-Download: http://kingargyle.github.com/googletv/serenity/alpha/Serenity-0.7.1.apk
-
-This is a bug fix release, and one special item.
-
-* Fix Aspect Ratio on LG TVs. Issue #12
-* Fix issue with TV Shows causing Force Closes when they are missing metadata.  Issue #13
-
-**The special item is that this version can also be sideloaded onto Tablets or Phones.  It is not optimized for those environments but it does run.  When running on a phone or tablet, the app prefers to use an external video player (i.e. like MX Player).  This may also work on the various Android USB sticks.  This is very experimental, and the main focus is still Google TV.**
-
-0.7.0 Available
-====
-
-Download: http://kingargyle.github.com/googletv/serenity/alpha/Serenity-0.7.0.apk
-
-* Fix Force Close issue with OSD display and pressing Back button.
-* Speed up screen drawing, reduce needless screen refreshes.
-* Screens now remember their position in galleries and don't restart from beginning if coming back into a screen or from playing a video.
-* Add ability to filter by Category and Secondary categories for Movies.
-* Possible fix for aspect ratios on LG tvs.
-
-
-0.6.2 Available
-====
-
-This is primarily a bug fix release.
-
-The on screen display for the internal player can be brought up with the INFO button on the remote.
-
-Download: http://kingargyle.github.com/googletv/serenity/alpha/Serenity-0.6.2.apk
-
-* Fix Issue #9 - Error when loading Movies with multiple media elements
-* Refactor Main Menu and Browsing layouts for easier expansion in the future.
-* Fix issue with info graphics getting cut off on the left hand side with movie browsing.
-
-0.6.1 Available
-====
-
-This is primarily a bug fix release.
-
-Download: http://kingargyle.github.com/googletv/serenity/alpha/Serenity-0.6.1.apk
-
-* Fix issue on some systems where Movies weren't displaying
-* Fix issue with duration counters in Internal Video Player not displaying correctly.
-* New Icon/Logo for the app.
-
-
-0.6.0 Available
-====
-
-Download: http://kingargyle.github.com/googletv/serenity/alpha/Serenity-0.6.0.apk
-
-* Added some debugging dialogs to help detect connectivity issues.
-* Issue #5 which was causing some menus to no appear for some users.
-* Add Summary information for tv shows/movies
-* Add Title for tv show/movie
-* Remove needless Playing textview
-* Expanded Summary field and adjust text size.
-* Tie OSD to INFO key use it to Hide and Show it.
-* Pause/Play from remote
-* Seek via mouse pad adjust slider
-* Option in preferences to use internal or external player
-
-All videos are played via Direct Play, no transcoding happens.  So Vizio CoStar owners with AC3 or DTS audio tracks in their shows or movies and no AVR to do decoding, sorry not for you yet.  The TV Show and Movie Browser will let you know though if there is a Dolby Digital or DTS soundtrack so you are forewarned ahead of time.
-
-
-
-0.5.0 Available
-====
-
-This is the first version that can be used to Browse and Playback TV Shows and Movies. Even though in an Alpha state it is stable enough for daily use.  View the [[ScreenShots]] of the app to see what you can expect.
-
-Download: http://kingargyle.github.com/googletv/serenity/alpha/Serenity-0.5.0.apk
-
-_You will need to sideload this app, it is not available in the playstore_
-
-Report Issues at: https://github.com/kingargyle/plexapp-client/issues
-
-* Full Screen browsing.  Each screen is optimized to make full use of the larger tv screensize and 10ft viewing experience.
-* Server Preferences - Plex Media Server IP Address and Port number.  Access either through Menu key, or Settings main menu
-* Tested and developed using a Vizio Costar and Plex Media Server 0.9.7.x, other versions may work.
-* Implements Movie Browsing and playback through external video player.
-  * Works with aVia or ViMu video players for direct play (no transcoding)
-* Browse TV Shows, By Season, or All Episodes.
-* Implements a very visual but simple interface.  When in Episode or Movie Browsing just Click (enter, OK) the episode/movie you want to watch.
-* To leave a screen use the Back key on your remote.
-* This program is very graphic intensive and uses the SD card of your device as a cache. Items are cached for up to 7 days.  It is not uncommon for it to use between 80 to 150 meg for the cache.  The caching and downloading of the images happens as needed so it will greatly depend on the size of your collection.
-
-This needs people test it and kick it's tires.  I only have a Vizio Costar to test and develop with so, I need people with other devices to help test this out.  I have tested against Plex Media Server for Linux v0.9.7.11.  If you run into issues please file a bug with the version of plex media server, and the google tv device (model number as well) that you are using.  Please be as descriptive as possible when reporting issues.
-
-For more information about the app and for Open Source projects and Creative Commons Licensed projects used in the application, see the [README](https://github.com/kingargyle/plexapp-client#readme) file.
 
 <a title="web analytics" href="http://statcounter.com/"
 target="_blank"><img
