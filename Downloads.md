@@ -50,9 +50,9 @@ Features and Improvements:
 * Allow D-Pad/Remote wrap around navigation in Movie and Episode gallery browser.  
 * Support for Plex meta data regarding Season and Episode number (finally found the info).
 * Indicate when a Movie or Episode has been partially watched.
-** Unwatched  no views or progress at zero
-** Partial Watched progress greater than zero but less than 90% of the complete duration.
-** Watched progress greater than 90% of the duration of the movie or episode.
+ * Unwatched  no views or progress at zero
+ * Partial Watched progress greater than zero but less than 90% of the complete duration.
+ * Watched progress greater than 90% of the duration of the movie or episode.
 * Tweak the Menu on the main screen.  Fixes mis-aligned text and polishes the look up a bit.
 
 
