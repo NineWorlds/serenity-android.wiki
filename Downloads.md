@@ -45,6 +45,16 @@ This is a development snapshot of the 1.3.0 series.  If you want to test this ve
 Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.3.5-M1.apk
 
 Features and Improvements:
+* Localization support for French and Spanish languages.  This only handles items the app itself provides items from Plex are not localized as that is the responsibility of the plex server, make sure you have it's settings set correctly to provide you localized descriptions.
+* Add Holo skin to Video and Music player Seeker Bar
+* Allow D-Pad/Remote wrap around navigation in Movie and Episode gallery browser.  
+* Support for Plex meta data regarding Season and Episode number (finally found the info).
+* Indicate when a Movie or Episode has been partially watched.
+** Unwatched  no views or progress at zero
+** Partial Watched progress greater than zero but less than 90% of the complete duration.
+** Watched progress greater than 90% of the duration of the movie or episode.
+* Tweak the Menu on the main screen.  Fixes mis-aligned text and polishes the look up a bit.
+
 
 
 1.3.3-M2 Available
