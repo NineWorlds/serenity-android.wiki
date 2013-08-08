@@ -42,7 +42,7 @@ The app requires the following permissions:
 ====
 This is a development snapshot of the 1.3.0 series.  If you want to test this version and have previously purchased Serenity from the Google Play Store, you will need to uninstall that version and install this version as the certificates that the app is signed with is not compatible.  When the app is released to the play store it will be signed with the release certificate and automatic updates will work.
 
-Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.3.5-M1.apk
+Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.3.6-M1.apk
 
 Features and Improvements:
 * Support Plex's "Good Day Mate" server discovery protocol.
