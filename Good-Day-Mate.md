@@ -14,6 +14,8 @@ The Roku code jumps through a lot of hoops to try and get a connection.  It loop
 
 With Serenity it seems that either the multicast address or local ip address will work if the Plex Media Server is running on a Mac or Linux based machine.  Unfortunately the local ip address doesn't see to work with Windows machines.   So starting with Serenity 1.3.6-M2 we'll be using the multicast address as Plex Home Theater appears to use.   Hopefully this allows better interoperability with Windows machines.
 
+Plex may be switching from multicast packets to broadcast packets. This is slated for a future version of the plex server and will also be implemented in the plex home theater client.   This may make the self discovery of servers more reliable in the future.
+
 Why were no servers found?
 =====
 
