@@ -24,7 +24,9 @@ If the packets are not getting out, you will need to configure your client manua
 Where are these example implementations?
 
 Android - https://github.com/EvanMcEwen/Plex-GDM-IntentService - Note does not broadcast on 239.0.0.250
+
 Plex Home Theater - https://github.com/awein/plex-home-theatre/blob/d580b104e950dce8ba7f04184661ff5c6bcc9947/plex/Network/NetworkService.h and https://github.com/awein/plex-home-theatre/blob/d580b104e950dce8ba7f04184661ff5c6bcc9947/plex/Network/NetworkServiceBrowser.h
+
 Plex Roku Client - https://github.com/plexinc/roku-client-public/blob/master/Plex/source/GDM.brs
 
 The goal here is to make this information as widely available as possible so that it is easier for third party plex developers to be able to build their tools.
