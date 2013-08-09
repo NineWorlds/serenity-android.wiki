@@ -22,3 +22,8 @@ Building
 ====
 
 Future place holder for building the app.
+
+Developer Resources
+=====
+
+* [[Unofficial Plex API Resources]] - A set of wiki pages and links to finding more information needed to develop clients for communicating with plex.
