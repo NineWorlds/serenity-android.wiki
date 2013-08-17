@@ -38,6 +38,25 @@ The app requires the following permissions:
 
 **Note:** This app makes use of Google Analytics Mobile for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  We do not share this information with others.
 
+1.4.0-M1 Available
+====
+This is a development snapshot of the 1.4.x series.  If you want to test this version and have previously purchased Serenity from the Google Play Store, you will need to uninstall that version and install this version as the certificates that the app is signed with is not compatible.  When the app is released to the play store it will be signed with the release certificate and automatic updates will work.
+
+Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.4.0-M1.apk
+
+Features and Improvements:
+* Implement sliding menu drawer
+ * Toggle menu drawer with Menu key on remote
+ * Navigate to menu drawer icon with D-Pad and select it.
+ * Press Back to close the drawer
+ 
+This implements functionality similar to the Google TV LeftNavBar, but keeps the menu hidden until it is requested.  The only screens that have the functionality right now are the MainMenu and the Movie Browser.
+
+**MainMenu** - menu drawer provides options for clearing the image cache, and a link to the early tutorial on using sernity.
+
+**Movie Browser** - menu drawer provides options currently for switching between Grid View and Details View.   The preference is remembered so the next time you come back into that screen you will get the last view displayed.
+
+
 1.3.7-M1 Available
 ====
 This is a development snapshot of the 1.3.0 series.  If you want to test this version and have previously purchased Serenity from the Google Play Store, you will need to uninstall that version and install this version as the certificates that the app is signed with is not compatible.  When the app is released to the play store it will be signed with the release certificate and automatic updates will work.
