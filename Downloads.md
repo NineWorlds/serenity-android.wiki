@@ -49,6 +49,8 @@ Features and Improvements:
  * Toggle menu drawer with Menu key on remote
  * Navigate to menu drawer icon with D-Pad and select it.
  * Press Back to close the drawer
+ * Slide menu drawer out from the left (works on touch enabled devices)
+ * Peek at menu drawer contents (works on touch enabled devices)
  
 This implements functionality similar to the Google TV LeftNavBar, but keeps the menu hidden until it is requested.  The only screens that have the functionality right now are the MainMenu and the Movie Browser.
 
