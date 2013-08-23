@@ -38,10 +38,34 @@ The app requires the following permissions:
 
 **Note:** This app makes use of Google Analytics Mobile for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  We do not share this information with others.
 
-1.4.0-M1 Available
+1.4.0-M2 Available
 ====
 This is a development snapshot of the 1.4.x series.  If you want to test this version and have previously purchased Serenity from the Google Play Store, you will need to uninstall that version and install this version as the certificates that the app is signed with is not compatible.  When the app is released to the play store it will be signed with the release certificate and automatic updates will work.
 
+Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.4.0-M2.apk
+
+Features and Improvements:
+* Implement Video Queue and Continuous Playback from queued videos
+* Fix issue with Subtitle dialog not displaying for TV Episodes if subtitles are available
+* Seek videos by percentage with keyboard. 1 = 10%, 2 = 20%, 3 = 30%,.... 0 = restart
+* Clean up Infographic icons for better clarity
+* Add "Clear Video Queue" option to main side menu on the first screen.
+* Long press a video and select "Add Video to Queue" to add it to the playback queue.
+* Long press any video and select "Play All Videos from Queue" to play back any videos in the queue.
+
+This is a first cut at Queueing videos for playback and continuous play.  So it is bound to have some
+bugs and usability issues.  One known issue is that if you have queued videos and press the Back button it will start the next video not take you back to the prior activity screen.  Will look into a prompt that will allow you to completely get out of the video queue playback.
+
+Videos are queued using a FIFO (First in First out method).  Once a video is started playing it is removed immediately from the queue.  If you need to clear the queue, just go the main menu, select options or hit the menu button on the remote, and select Clear Video Queue from the sliding menu.
+
+Single videos can still be played, just make sure your Video Queue is empty.  More enhancements and refinement to come in 1.4.0-M3. Please provide feedback and suggestions for improvement.
+
+
+
+
+
+1.4.0-M1 Available
+====
 Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.4.0-M1.apk
 
 Features and Improvements:
