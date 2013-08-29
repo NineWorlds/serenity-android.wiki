@@ -4,14 +4,18 @@
 
 This is optimized for home use with a large screen TV or a tablet.  It may run on phones but is not optimized for the smaller screens.
 
-View the [[ScreenShots]] of the app to see what you can expect.
-
 <a href="https://play.google.com/store/apps/details?id=us.nineworlds.serenity">
   <img alt="Get it on Google Play"
        src="https://developer.android.com/images/brand/en_generic_rgb_wo_45.png" />
 </a>
 
 You can follow the activity on our <a href="https://plus.google.com/100427843958963974912" rel="publisher">Google+</a> page as well, join the discussion, help shape the future of Serenity.
+
+More information about Serenity can be found in the FLOSS Weekly interview:
+
+<a href="http://twit.tv/show/floss-weekly/256>
+<img src="https://lh3.googleusercontent.com/-rnMxvsbEQLM/Uh-KzK4rYJI/AAAAAAAAAkw/OsX0xhWZ88k/w640-h366-no/serenityforandroid.png"/>
+</a>
 
 **Note:** The free version here is signed with a different certificate than the one in the google play store. If you want to install the version from the play store, uninstall the sideloaded version first.  The apps are the same, just signed with different keys, and you get automatic updates from the play store.  Play store versions help fund future development.
 
