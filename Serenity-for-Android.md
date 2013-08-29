@@ -13,9 +13,7 @@ You can follow the activity on our <a href="https://plus.google.com/100427843958
 
 More information about Serenity can be found in the FLOSS Weekly interview:
 
-<a href="http://twit.tv/show/floss-weekly/256>
-<img src="https://lh3.googleusercontent.com/-rnMxvsbEQLM/Uh-KzK4rYJI/AAAAAAAAAkw/OsX0xhWZ88k/w640-h366-no/serenityforandroid.png"/>
-</a>
+[![ScreenShot](https://lh3.googleusercontent.com/-rnMxvsbEQLM/Uh-KzK4rYJI/AAAAAAAAAkw/OsX0xhWZ88k/w640-h366-no/serenityforandroid.png)](http://twit.tv/show/floss-weekly/256)
 
 **Note:** The free version here is signed with a different certificate than the one in the google play store. If you want to install the version from the play store, uninstall the sideloaded version first.  The apps are the same, just signed with different keys, and you get automatic updates from the play store.  Play store versions help fund future development.
 
