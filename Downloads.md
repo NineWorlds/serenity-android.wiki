@@ -38,10 +38,26 @@ The app requires the following permissions:
 
 **Note:** This app makes use of Google Analytics Mobile for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  We do not share this information with others.
 
-1.4.0-M2 Available
+1.4.0-M3 Available
 ====
 This is a development snapshot of the 1.4.x series.  If you want to test this version and have previously purchased Serenity from the Google Play Store, you will need to uninstall that version and install this version as the certificates that the app is signed with is not compatible.  When the app is released to the play store it will be signed with the release certificate and automatic updates will work.
 
+Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.4.0-M3.apk
+
+Features and Improvements:
+* Continuous Play support for External Players
+* Preference to enable or disable queue support for external players
+* Pressing Back exits video queue playback.  Continuous play happens once the current video reaches the end.
+* Playing videos from the Queue always starts at the beginning of each video.
+* Play All has moved to the Side Menu
+* Added side menu to Episode browser.
+* Improved D-Pad navigation with Sliding Menu
+* Change Log dialog for when a new version is installed.
+* Reminder prompt to rate the app in the play store.  (Note this is a one time prompt, 14 days after initial installation of the app).
+* Force ViMu to start playback from Plex's offset position.
+
+1.4.0-M2 Available
+====
 Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.4.0-M2.apk
 
 Features and Improvements:
