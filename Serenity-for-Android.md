@@ -71,6 +71,7 @@ The app provides access to your Plex Media Server data that is served locally.  
   * Video Format
   * Audio Channels
 * Resume ability for picking up where you left off with a video.
+* Video Queue and Continuous Play back of items in the queue.
 * On Screen Display enabled and disabled by pressing **Info** button on a Google TV remote.
 * Preference setting to use the Plex Media Server calculated aspect ratio for playback.
 * Movie/TV Show watched/unwatched count.
