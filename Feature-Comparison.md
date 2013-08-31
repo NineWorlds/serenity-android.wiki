@@ -18,14 +18,24 @@ Here is a brief comparison between what is supported by Plex for Android and Ser
   <td>Yes</td>
 </tr>
 <tr>
+  <td>Queue Movies and TV Shows</td>
+  <td>No</td>
+  <td>Yes</td>
+</tr>
+<tr>
+  <td>Continuous Play of Movies/TV Shows</td>
+  <td>No</td>
+  <td>Yes</td>
+</tr>
+<tr>
   <td>Transcoding support</td>
   <td>Yes</td>
   <td>No</td>
 </tr>
 <tr>
    <td>Server Discovery</td>
-   <td>Yes - proprietary udp protocol</td>
-   <td>Yes - uses industry standard DLNA protocol</td>
+   <td>Yes</td>
+   <td>Yes</td>
 </tr>
 <tr>
   <td>Detail Meta Data for Movies and TV Shows</td>
@@ -99,7 +109,7 @@ Here is a brief comparison between what is supported by Plex for Android and Ser
 </tr>
 <tr>
    <td>Chromecast Support</td>
-   <td>Unknown</td>
+   <td>Planned</td>
    <td>Planned - for direct play items only</td>
 </tr>
 </table>
