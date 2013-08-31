@@ -45,6 +45,27 @@ This is a development snapshot of the 1.4.x series.  If you want to test this ve
 Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.4.0-M3.apk
 
 Features and Improvements:
+
+1.4.0-RC4 Available
+====
+This is a development snapshot of the 1.4.x series.  If you want to test this version and have previously purchased Serenity from the Google Play Store, you will need to uninstall that version and install this version as the certificates that the app is signed with is not compatible.  When the app is released to the play store it will be signed with the release certificate and automatic updates will work.
+
+Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.4.0-RC4.apk
+
+Features and Improvements:
+* Fix issue for Logitech Revue and 1st generation Sony Google TVs not displaying some main menu background images. (Thanks to Thomas and Denys for reporting and testing)
+* Make sure focus is going to Gallery's first instead of menu icon.
+* Make it clearer when the Gallery has focus.  Blue box focus, gray box selected but not focused.
+* Removed Change Log...will add it back during a maintenance release.
+
+
+1.4.0-M3 Available
+====
+This is a development snapshot of the 1.4.x series.  If you want to test this version and have previously purchased Serenity from the Google Play Store, you will need to uninstall that version and install this version as the certificates that the app is signed with is not compatible.  When the app is released to the play store it will be signed with the release certificate and automatic updates will work.
+
+Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.4.0-M3.apk
+
+Features and Improvements:
 * Continuous Play support for External Players
 * Preference to enable or disable queue support for external players
 * Pressing Back exits video queue playback.  Continuous play happens once the current video reaches the end.
