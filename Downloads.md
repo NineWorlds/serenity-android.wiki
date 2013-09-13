@@ -38,6 +38,25 @@ The app requires the following permissions:
 
 **Note:** This app makes use of Google Analytics Mobile for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  We do not share this information with others.
 
+1.4.2-M1 Available
+====
+This is a development snapshot of the 1.4.x series.  If you want to test this version and have previously purchased Serenity from the Google Play Store, you will need to uninstall that version and install this version as the certificates that the app is signed with is not compatible.  When the app is released to the play store it will be signed with the release certificate and automatic updates will work.
+
+Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.4.2-M1.apk
+
+Features and Improvements:
+* Better D-Pad support for Android based TV sticks and boxes.
+* OUYA game controller support!
+ * L1, R1 - Rewind/Fast Forward in video play back, Page Back/Page Forward in browser modes.
+ * Y button - Info when playing video with internal player, Context menu when browsing.
+ * O - Pause when playing a video
+ * Ouya Menu - brings open the sliding side menu when available.
+* Layout tweaks for Android 4.3 devices
+* Google TV remote support for playing videos from tablet on Google TV
+* Play on TV renamed "Cast/Fling with"
+* Fix reported Null Pointer Crash when browsing gallery.
+
+
 1.4.1-M1 Available
 ====
 This is a development snapshot of the 1.4.x series.  If you want to test this version and have previously purchased Serenity from the Google Play Store, you will need to uninstall that version and install this version as the certificates that the app is signed with is not compatible.  When the app is released to the play store it will be signed with the release certificate and automatic updates will work.
