@@ -56,18 +56,18 @@ General
   <tr>
     <td>Context Menu</td>
     <td>Long Press</td>
-    <td>C</td>
+    <td>C, Button Y</td>
     <td>Brings up the Context menu for the currently focused item if any.</td>
   </tr>
   <tr>
     <td>Page Forward</td>
-    <td>FF, Next Key, Channel Down</td>
+    <td>FF, Next Key, Channel Down, Button R1</td>
     <td>F</td>
     <td>Moves forward through a Movie/Episode list 10 items at a time.</td>
   </tr>
   <tr>
     <td>Page Backwards</td>
-    <td>REW, Previous Key, Channel Down</td>
+    <td>REW, Previous Key, Channel Down, Button L1</td>
     <td>R</td>
     <td>Moves backward through a Movie/Episode list 10 items at a time.</td>
   </tr>
@@ -92,13 +92,13 @@ Video Playback
   <tr>
     <td>On Screen Display</td>
     <td>INFO</td>
-    <td>I</td>
+    <td>I, Button Y</td>
     <td>Show/Hide on screen Display</td>
   </tr>
   <tr>
     <td>Pause</td>
     <td>Pause</td>
-    <td>P or Space Bar</td>
+    <td>P or Space Bar, Button X/A</td>
     <td>Pause video</td>
   </tr>
   <tr>
@@ -110,13 +110,13 @@ Video Playback
   <tr>
     <td>Skip Forward</td>
     <td>FF</td>
-    <td>F</td>
+    <td>F, Button R1</td>
     <td>Skip Forward 10 seconds</td>
   </tr>
   <tr>
     <td>Skip Backward 10 seconds</td>
     <td>REW</td>
-    <td>R</td>
+    <td>R, Button L1</td>
     <td>Skip Backward 10 seconds</td>
   </tr>
   <tr>
