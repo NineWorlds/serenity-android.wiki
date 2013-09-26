@@ -48,7 +48,8 @@ Features and Improvements:
 * TV Show Grid view
 * TV Episode Grid View for Season view
 * Sliding menu for TV Show and Seasons
-
+* Play all Videos from Queue option for TV Show and Seasons menu (need to add videos to queue)
+* Fix issue for Movie Grid View and in progress videos not playing.
 
 1.4.3-M2 Available
 ====
