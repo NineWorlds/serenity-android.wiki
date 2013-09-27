@@ -38,9 +38,23 @@ The app requires the following permissions:
 
 **Note:** This app makes use of Google Analytics Mobile for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  We do not share this information with others.
 
-1.4.4-M1 Available
+1.4.4-M2 Available
 ====
 This is a development snapshot of the 1.4.x series.  If you want to test this version and have previously purchased Serenity from the Google Play Store, you will need to uninstall that version and install this version as the certificates that the app is signed with is not compatible.  When the app is released to the play store it will be signed with the release certificate and automatic updates will work.
+
+Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.4.4-M2.apk
+
+Features and Improvements:
+* Add All episodes in a season or a series through Seasons view to Video Queue
+* Add TV Show Title to TV Show Grid view browser
+* Increase number of viewable seasons on Season view.
+* Add Overscan preference setting.  Enable if screen elements are being cutoff due to TV overscan.
+* Enable context menu keys and remote buttons on Seasons view.
+* Improved focus when entering Seasons view for the first time.
+
+
+1.4.4-M1 Available
+====
 
 Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.4.4-M1.apk
 
