@@ -42,6 +42,20 @@ The app requires the following permissions:
 ====
 This is a development snapshot of the 1.5.x series.  If you want to test this version and have previously purchased Serenity from the Google Play Store, you will need to uninstall that version and install this version as the certificates that the app is signed with is not compatible.  When the app is released to the play store it will be signed with the release certificate and automatic updates will work.
 
+Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.5.0-M2.apk
+
+* Improved integration with MX Player/Pro and ViMu players.  Now will prompt for Resume if necessary.  If you choose Restart it will start from the beginning if you choose to Resume it'll pass the resume offset position. 
+* Fixed issue with On Deck in the TV Shows not updating the playback position if using an external player.   Playback position will now be updated, if a show is watched at least 91% it will be marked as Watched.   Screen should refresh after playback finishes and the next episode should be available to be selected. 
+* TV Shows now have their own preference option to select the Preferred Starting Category filter.   Movies and TV Shows no longer share the same preference.  Existing preference only affects movies, you will need to select one for TV shows if you want something other than the default All. 
+* Details view for Movies and Episodes now shows the Duration of the Movie or Episode in the infographic bar. 
+
+A note about the MX Player support.   By default MX Player will try to handle Resuming itself.  It is recommended to disable this functionality in MX Player by going to it's settings then Tools->Player->Resume Watch and changing the value to No.   If this is not done, then you may be prompted twice for the Resume if you selected to Restart from the beginning.    ViMu doesn't have this issue.    
+
+System Default players will never get the Resume prompt as we have no way of knowing if they can do a resume and return the necessary information back to Serenity to update Plex. 
+
+1.5.0-M1 Available
+====
+
 Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.5.0-M1.apk
 
 Features and Improvements:
