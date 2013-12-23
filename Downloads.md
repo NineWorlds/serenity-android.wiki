@@ -43,7 +43,7 @@ The app requires the following permissions:
 Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.5.5-M1.apk
 
 * Fix focus issues on devices that don't identify themselves as Android TV devices.
-
+* Provide better support for XLarge displays (i.e. Nexus 10, Kindle Fire HD and HDX)
 
 1.5.4-M1 Available
 ====
