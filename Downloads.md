@@ -38,6 +38,16 @@ The app requires the following permissions:
 
 **Note:** This app makes use of Google Analytics Mobile for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  We do not share this information with others.
 
+1.6.0-M1 Available
+====
+Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.6.0-M1.apk
+
+* Support for playing back Movie or Episode Trailers/Previews if found on YouTube.
+
+The YouTube Trailer support requires the Official YouTube app be installed.  Trailer support won't be
+enabled currently without the official app installed on a device.
+
+
 1.5.5-M1 Available
 ====
 Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.5.5-M1.apk
