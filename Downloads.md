@@ -38,6 +38,16 @@ The app requires the following permissions:
 
 **Note:** This app makes use of Google Analytics Mobile for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  We do not share this information with others.
 
+1.6.0-M5 Available
+====
+Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.6.0-M5.apk
+
+* Add preference setting whether TV Shows previews are searched for on YouTube.  Disabled by default.
+
+If you have used prior versions of 1.6.0, you may want to Clear the apps data to reset the internal SQL database used for caching youtube content.
+
+
+
 1.6.0-M4 Available
 ====
 Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.6.0-M4.apk
