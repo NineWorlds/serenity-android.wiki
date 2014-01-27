@@ -38,6 +38,15 @@ The app requires the following permissions:
 
 **Note:** This app makes use of Google Analytics Mobile for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  We do not share this information with others.
 
+1.6.1-M1 Available
+====
+Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.6.1-M1.apk
+
+* Fix some force close issues when browsing Movies that don't have trailers.
+
+Note this version is already in the Play Store and Amazon App stores.
+
+
 1.6.0-M5 Available
 ====
 Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.6.0-M5.apk
