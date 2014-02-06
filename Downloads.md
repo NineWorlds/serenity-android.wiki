@@ -38,6 +38,23 @@ The app requires the following permissions:
 
 **Note:** This app makes use of Google Analytics Mobile for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  We do not share this information with others.
 
+1.7.0-M1 Available
+====
+Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.7.0-M1.apk
+
+* Smart Play TV Shows - In TV Show Browser while selecting a Poster or Banner in grid or detail view, pressing play will play the first unwatched episode in that series. (contributed by Alon Albert)
+* New Unwatched Overlay indicator - indicates the number of unwatched shows (contributed by Alon Albert)
+* Migrated RESTful calls to Plex to use Android Volley library.
+* Performance tweaks for image caching and loading.
+* Make use of Square's OkHttp library for network requests.
+* Tweaks to updating the watched status on plex (contributed by Alon Albert)
+* Time of Day option for internal video player, press T on your remote to toggle display of the Time of day while a video is being played (contributed by Alon Albert)
+* Play button can behave like Info button on remotes. Brings up the OSD for the internal video player. (contributed by Alon Albert)
+
+Thanks again to Alon Albert for the patches and additional features.
+
+
+
 1.6.1-M1 Available
 ====
 Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.6.1-M1.apk
