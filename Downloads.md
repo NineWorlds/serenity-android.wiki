@@ -38,6 +38,23 @@ The app requires the following permissions:
 
 **Note:** This app makes use of Google Analytics Mobile for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  We do not share this information with others.
 
+1.7.0-M2 Available
+====
+Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.7.0-M2.apk
+
+* New Overscan setup screen for devices that don't compensate for overscan. (Alon Albert)
+* Add version number to About dialog
+* Improved watched state while playing videos.
+* Various bug fixes and force close fixes
+* Migrate Seasons retrieval REST calls to use Volley
+* Improve UI responsiveness in Detail view by moving Trailer checking to Handler
+* Migrate TV Show retrieval REST calls to use Volley
+* Request resized images from Plex, improves display of Grid view on 1st generation Google TV devices
+* Configure how FF, REW behave in Settings for internal player.
+* French, German and Spanish translations updated.
+
+
+Thanks again to Alon Albert for the patches and additional features.
 1.7.0-M1 Available
 ====
 Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.7.0-M1.apk
