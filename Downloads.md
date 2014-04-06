@@ -38,6 +38,14 @@ The app requires the following permissions:
 
 **Note:** This app makes use of Google Analytics Mobile for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  We do not share this information with others.
 
+1.7.3-M1 Available
+====
+Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.7.3-M1.apk
+
+* Upgrade Volley to 1.0.3
+* Update OKHttp library
+* Ready support for Amazon Fire TV
+
 1.7.2-M1 Available
 ====
 Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.7.2-M1.apk
