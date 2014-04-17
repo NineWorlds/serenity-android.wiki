@@ -105,19 +105,19 @@ Video Playback
     <td>Play</td>
     <td>Play</td>
     <td>P or Space Bar</td>
-    <td>Resume or Play video</td>
+    <td>Resume or Play video. While playing, pressing Play again will display Info On Screen Display.</td>
   </tr>
   <tr>
     <td>Skip Forward</td>
     <td>FF</td>
     <td>F, Button R1</td>
-    <td>Skip Forward 10 seconds</td>
+    <td>Skip Forward 10 seconds or what is defined in the settings.</td>
   </tr>
   <tr>
     <td>Skip Backward 10 seconds</td>
     <td>REW</td>
     <td>R, Button L1</td>
-    <td>Skip Backward 10 seconds</td>
+    <td>Skip Backward 10 seconds or what is defined in the settings</td>
   </tr>
   <tr>
     <td>Stop</td>
