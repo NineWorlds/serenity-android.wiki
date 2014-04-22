@@ -9,6 +9,10 @@ This is optimized for home use with a large screen TV or a tablet.  It may run o
        src="https://developer.android.com/images/brand/en_generic_rgb_wo_45.png" />
 </a>
 
+Also Available for the Amazon Fire TV, Kindle Fire, and Android devices from the Amazon App Store.
+<a href="http://www.amazon.com/gp/product/B00H3UBS2O/ref=sr_1_3"><img class="aligncenter size-full wp-image-1034" src="http://intellectualcramps.files.wordpress.com/2013/12/6a0148c71fb71b970c0153901475c3970b-pi.png" alt="6a0148c71fb71b970c0153901475c3970b-pi" width="300" height="100" /></a>
+
+
 You can follow the activity on our <a href="https://plus.google.com/100427843958963974912" rel="publisher">Google+</a> page as well, join the discussion, help shape the future of Serenity.
 
 More information about Serenity can be found in the FLOSS Weekly interview:
