@@ -11,6 +11,9 @@ Serenity is a Plex Media Server client for Google TV and Android Tablets.
        src="https://developer.android.com/images/brand/en_generic_rgb_wo_45.png" />
 </a>
 
+<a href="http://www.amazon.com/gp/product/B00H3UBS2O/ref=sr_1_3"><img class="aligncenter size-full wp-image-1034" src="http://intellectualcramps.files.wordpress.com/2013/12/6a0148c71fb71b970c0153901475c3970b-pi.png" alt="6a0148c71fb71b970c0153901475c3970b-pi" width="300" height="100" /></a>
+
+
 This project is in the [google play store](https://play.google.com/store/apps/details?id=us.nineworlds.serenity).  It retails for $1.99 USD, but for those that want to test drive the app before purchase, or for whatever reason can't purchase the app from the play store.  You can download it here and install it manually.  No need pirate it as you have a free option to get the exact same app.  The only difference is the certificate that the app is signed with.  The ones downloaded here are mainly development snapshots, and the certificate expires in 2 years.  For those that want to make enhancements, the source code is available and you can build the app yourself.
 
 If downloading and installing manually, please make sure you have "Allow Unknown sources checked" in your devices settings.  
