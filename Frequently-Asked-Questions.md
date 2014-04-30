@@ -15,9 +15,9 @@ The work around for these cases are the following.
 
 3.  Use Mencoder to copy the existing audio and video tracks to a different container without re-encoding them.  This is probably the fastest method and you won't loose the quality.  It is similar to what Plex does on the server side.  More information here: http://www.mplayerhq.hu/DOCS/HTML/en/menc-feat-selecting-codec.html
 
-   mencoder input.avi -o output.mp4 -oac copy -ovc copy 
+   mencoder input.avi -o output.mp4 -oac copy -fafmttg 0x2000 -ovc copy 
 
-The above will taken a video file and copy both the audio and video content unchanged to an MP4 container that can be played on the Amazon Fire TV.
+The above will take a video file and copy both the audio and video content unchanged to an MP4 container that can be played on the Amazon Fire TV.  It sets the audio tag to AC-3 Pass Thru.
 
 4. Use Handbrake to re-encode the videos into MP4s that are compatible with the Fire TV.
 
