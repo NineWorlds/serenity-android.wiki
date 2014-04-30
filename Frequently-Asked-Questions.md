@@ -1,3 +1,24 @@
+Amazon Fire TV
+----
+
+The Amazon Fire TV has strict restriction on what Audio and Video containers can be played successfully together.  This section covers common problems people run into with the Fire TV.
+
+No Sound when playing back Dolby Digital audio on the Amazon Fire TV
+=====
+Dolby Digital is only supported with the Amazon Fire TV if the media in question is using an MP4 container.  MKVs, MPEGS, M2TS, or other containers will not play back the video with sound.  Only MP4s will work.  
+
+The work around for these cases are the following.
+
+1. To side load a player like MX Player, VLC, or other video player that has a built in decoder onto the device and set Serenity to use the External player to play back the video.  Unfortunately this probably won't output Surround Sound but just Stereo playback.
+
+2. Take the videos and add a second audio track to them encoded as AAC 5.1 audio.  Make it the first track and the Dolby Digital track the second track.  When the video is played back you should get sound as the AAC audio track being the first will play back, and no transcoding will be necessary.  Again you may only get Stereo this way.
+
+3.  Use Mencoder to copy the existing audio and video tracks to a different container without re-encoding them.  This is probably the fastest method and you won't loose the quality.  It is similar to what Plex does on the server side.  More information here: http://www.mplayerhq.hu/DOCS/HTML/en/menc-feat-selecting-codec.html
+
+4. Use Handbrake to re-encode the videos into MP4s that are compatible with the Fire TV.
+
+It is unfortunate that Amazon has gone the route where they only support Dolby Digital in MP4 containers, but there are work arounds for people to get their content playing correctly.
+
 MyPlex Support
 ----
 See our [[MyPlex]] support page for getting Serenity and MyPlex configurations to play nicely.
