@@ -1,6 +1,7 @@
 The following are the current Remote and Keyboard short cuts supported by Serenity as of version 1.2.4.
 
 * 1.3.0-M3 adds support for Channel Up and Channel Down keys for Gallery and Grid View navigation.
+* 1.7.4b - adds support for MENU key to act as INFO when playing a video.
 
 General
 -----
@@ -92,7 +93,7 @@ Video Playback
   <tr>
     <td>On Screen Display</td>
     <td>INFO</td>
-    <td>I, Button Y</td>
+    <td>I, Button Y, MENU</td>
     <td>Show/Hide on screen Display</td>
   </tr>
   <tr>
