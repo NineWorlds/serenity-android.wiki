@@ -92,8 +92,8 @@ Video Playback
   </tr>
   <tr>
     <td>On Screen Display</td>
-    <td>INFO</td>
-    <td>I, Button Y, MENU</td>
+    <td>INFO, MENU</td>
+    <td>I, Button Y</td>
     <td>Show/Hide on screen Display</td>
   </tr>
   <tr>
