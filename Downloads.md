@@ -41,6 +41,14 @@ The app requires the following permissions:
 
 **Note:** This app makes use of Google Analytics Mobile for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  We do not share this information with others.
 
+1.7.4-M3 Available
+====
+Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.7.4-M3.apk
+
+* When playing a video with the internal player, Menu key will bring up/close HUD/OSD.  (Fire TV).
+* Android Universal ImageLoader updated to 1.9.2, improves caching and loading of images.
+
+
 1.7.4-M2 Available
 ====
 Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.7.4-M2.apk
