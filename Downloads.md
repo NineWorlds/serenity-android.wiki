@@ -41,6 +41,25 @@ The app requires the following permissions:
 
 **Note:** This app makes use of Google Analytics Mobile for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  We do not share this information with others.
 
+1.8.0-M1 
+====
+Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.8.0-M1.apk
+
+* Redesign to use DrawerLayout pattern.
+* Progress is indicated via Indeterminate Progress Bar in action bar
+* Fix issue with Stars being Green instead of Blue.
+* Initial Android TV Launcher support
+* Fix issue with Unwatched badge not displaying counts if over 99 items exist.
+
+Android TV support is limited to being able to Launch the app and have it appear in the Launcher.  Further support for Android TV will occur once the SDK stablizes.   Sernity DOES run as is, just doesn't use any of
+the leanback API.
+
+Known Issues:
+* Both Indeterminate and Progress bar are being displayed
+* Android KitKat 4.4.4 using touch screen for pausing when playing back causes a force close.
+* Shading of the actionbar isn't consistent.
+
+
 1.7.4-M3 Available
 ====
 Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.7.4-M3.apk
