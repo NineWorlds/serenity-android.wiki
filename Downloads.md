@@ -41,6 +41,16 @@ The app requires the following permissions:
 
 **Note:** This app makes use of Google Analytics Mobile for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  We do not share this information with others.
 
+1.8.0-M2 
+====
+Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.8.0-M2.apk
+
+* Fix actionabar background transparency issues.
+* Correctly adjust screen decor when using Overscan compensator
+* Do not mark as WATCHED when using an unsupported external player.
+* Works on Amazon Fire TV, OUYA, Google TV V2 or higher, Android Tablets 3.2 or higher, and Android TV.
+
+
 1.8.0-M1 
 ====
 Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.8.0-M1.apk
