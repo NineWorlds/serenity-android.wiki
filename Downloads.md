@@ -41,6 +41,16 @@ The app requires the following permissions:
 
 **Note:** This app makes use of Google Analytics Mobile for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  We do not share this information with others.
 
+1.8.0-M3 
+====
+Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.8.0-M3.apk
+
+* New : Add ability to get to Settings from Slide out Navigation Menu
+* New : Add Android TV specific launcher ico
+* New : Upgrade Logos to use Material Design styling.
+* New : On Screen Display time for the internal player is now configurable.  Default is 5 seconds before it disappears.
+* Fix issue with dual progress bars being displayed in Actionbar.
+
 1.8.0-M2 
 ====
 Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.8.0-M2.apk
