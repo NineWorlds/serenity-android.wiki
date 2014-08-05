@@ -47,8 +47,10 @@ Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.8.0
 
 * New : Android TV Recommendations for OnDeck.
 * New : Preference setting to control if Serenity contributes Recommendations.
+* Contributed Recommendations will launch appropriate player based on user preferences. If external
+player is used and supports updating meta data in Plex progress and watched status will be updated.
+* Recommendations are ranked by how much viewing progress as occurred.
 * Leanback Library support.
-
 
 1.8.0-M3 
 ====
