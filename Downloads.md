@@ -41,6 +41,15 @@ The app requires the following permissions:
 
 **Note:** This app makes use of Google Analytics Mobile for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  We do not share this information with others.
 
+1.8.1-M1
+====
+Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.8.0-M1.apk
+
+* New : Android TV Recommendations for OnDeck.
+* New : Preference setting to control if Serenity contributes Recommendations.
+* Leanback Library support.
+
+
 1.8.0-M3 
 ====
 Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.8.0-M3.apk
