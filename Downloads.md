@@ -41,6 +41,17 @@ The app requires the following permissions:
 
 **Note:** This app makes use of Google Analytics Mobile for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  We do not share this information with others.
 
+1.8.1-M2
+====
+Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.8.1-M2.apk
+
+* Fix possible crash on startup for some ADT-1 devices.
+* Fix issue on Google TV v3 devices where Android TV recommendation service would put recommendations in the notification drawer
+* Improved YouTube Trailer search.  Should be significantly faster finding initial trailers. Must have a compatible Google Play Services and offical Youtube app on device.
+* Only run recommendation engine if Leanback system feature is available.
+* New : Preference setting to control if Serenity contributes Recommendations.
+* Reduce file size of the apk by about a meg.
+
 1.8.1-M1
 ====
 Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.8.1-M1.apk
