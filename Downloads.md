@@ -43,7 +43,7 @@ The app requires the following permissions:
 
 1.8.1-M1
 ====
-Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.8.0-M1.apk
+Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.8.1-M1.apk
 
 * New : Android TV Recommendations for OnDeck.
 * New : Preference setting to control if Serenity contributes Recommendations.
