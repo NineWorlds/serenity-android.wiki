@@ -4,7 +4,7 @@ Consider Donating to help fund further development.  A portion of all donations 
 
 <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=W7GSTC8G3966N"><img alt="" border="0" src="https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif"></a>
 
-Serenity is a Plex Media Server client for Google TV and Android Tablets. 
+Serenity is a Plex Media Server client for Google TV, Amazon Fire TV, Android TV and Android Tablets. 
 
 <a href="https://play.google.com/store/apps/details?id=us.nineworlds.serenity">
   <img alt="Get it on Google Play"
@@ -40,6 +40,17 @@ The app requires the following permissions:
 * Access Network State - See Internet permission.
 
 **Note:** This app makes use of Google Analytics Mobile for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  We do not share this information with others.
+
+
+1.8.2-M1
+====
+Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.8.2-M1.apk
+
+* Various bug fixes that could cause Force Closes to occur.
+* Long press now consistently brings up Context Menu for items in Gallery or Grid views.
+* TV Show and Season Detail views now support wrap around navigation for the bottom Gallery of Images. Must use a D-Pad or Remote control.  This behaves just like the Movies Detail.
+* On Screen Display while playing back a video now correctly sends Click events to Pause, FF, and REW on screen buttons when clicked.
+
 
 1.8.1-M4
 ====
