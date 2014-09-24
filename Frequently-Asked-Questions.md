@@ -3,6 +3,17 @@ Amazon Fire TV
 
 The Amazon Fire TV has strict restriction on what Audio and Video containers can be played successfully together.  This section covers common problems people run into with the Fire TV.
 
+Prompted to use Picture Viewer when playing  a video
+=====
+If you are being prompted to use a picture viewer to play back your MKVs.  This means that the Amazon Fire TV is trying to launch the video with an external player and the only one that it finds is the default picture viewer on the device.   You have a couple of options:
+
+1. Install an external player like MX Player on the device, and then in the apps settings select Prefered External Player and select MX Player.
+
+2. Go to the apps Settings, and uncheck Use External Player.  Also check Prefer Plex Aspect Ratio. 
+
+Note that if you use the internal player then MKVs that have AC-3 audio will play but without sound.  MP4s with AC-3 audio will play correctly.  MKVs with AAC audio will also play correctly.
+
+
 No Sound when playing back Dolby Digital audio on the Amazon Fire TV
 =====
 Dolby Digital is only supported with the Amazon Fire TV if the media in question is using an MP4 container.  MKVs, MPEGS, M2TS, or other containers will not play back the video with sound.  Only MP4s will work.  
