@@ -41,6 +41,14 @@ The app requires the following permissions:
 
 **Note:** This app makes use of Google Analytics Mobile for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  We do not share this information with others.
 
+1.8.3-M1
+Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.8.3-M1.apk
+
+* Fix Toggle Watch Status issue in TV Shows for both Gallery and Grid views.
+* Don't crash when running on an unsupported device but show information message.
+* Upgrade to Android Universal Image Loader 1.9.3.
+
+
 
 1.8.2-M2
 ====
