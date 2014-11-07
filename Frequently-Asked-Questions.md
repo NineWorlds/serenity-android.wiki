@@ -6,11 +6,11 @@ Android TV devices include the developer ADT-1, and the Nexus Player.  Other man
 No Audio or Video
 =====
 
-The Android TV devices base units only support MP4/MKV containers, and AAC audio and pass through of AC-3. If you are trying to use the internal video player, it will only reliablly play back MP4 with AAC audio, or MKV with AAC audio.  H.264 video is required for both containers.
+The Android TV devices base units only support MP4/MKV containers, and AAC audio and pass through of AC-3. If you are trying to use the internal video player, it will only reliably play back MP4 with AAC audio, or MKV with AAC audio.  H.264 video is required for both containers.
 
 For best results it is recommended to side load, MX Player or push it to the device from the google play store.   If you need MX Player, you can download it from the developer directly, and then side load it on the device.
 
-https://sites.google.com/site/mxvpen/download
+https://sites.google.com/site/mxvpen/translation/test-build
 
 You can then set Serenity to always use MX Player as the preferred External Player, and video and audio will be played back as expected.
 
