@@ -3,6 +3,15 @@ Android TV
 
 Android TV devices include the developer ADT-1, and the Nexus Player.  Other manufactures will be releasing devices that make use of Android TV and each may have their own unique issues.   This section covers common problems people run into with Android TV devices.
 
+Server is not auto discovered:
+====
+
+Please see the article regarding MyPlex in how to fix these issues:
+
+https://github.com/NineWorlds/serenity-android/wiki/MyPlex
+
+
+
 No Audio or Video
 =====
 
