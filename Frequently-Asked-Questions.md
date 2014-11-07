@@ -1,3 +1,22 @@
+Android TV
+----
+
+Android TV devices include the developer ADT-1, and the Nexus Player.  Other manufactures will be releasing devices that make use of Android TV and each may have their own unique issues.   This section covers common problems people run into with Android TV devices.
+
+No Audio or Video
+=====
+
+The Android TV devices base units only support MP4/MKV containers, and AAC audio and pass through of AC-3. If you are trying to use the internal video player, it will only reliablly play back MP4 with AAC audio, or MKV with AAC audio.  H.264 video is required for both containers.
+
+For best results it is recommended to side load, MX Player or push it to the device from the google play store.   If you need MX Player, you can download it from the developer directly, and then side load it on the device.
+
+https://sites.google.com/site/mxvpen/download
+
+You can then set Serenity to always use MX Player as the preferred External Player, and video and audio will be played back as expected.
+
+As others devices come available that support a wider range of video/audio codecs and containers, then the internal player will be able to play more items directly without the use of an external player.
+
+
 Amazon Fire TV
 ----
 
