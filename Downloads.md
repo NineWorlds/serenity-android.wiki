@@ -39,7 +39,19 @@ The app requires the following permissions:
 * Write to External Storage - For caching of downloaded images from the Plex Media Server.
 * Access Network State - See Internet permission.
 
-**Note:** This app makes use of Google Analytics Mobile for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  We do not share this information with others.
+**Note:** This app makes use of Google Analytics Mobile for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  We do not 
+share this information with others.
+
+1.9.0-M1
+====
+Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.9.0-M1.apk
+
+* Migrate to using Dagger dependency injection library
+* Upgrade to latest version of Android Leanback and Android 5.0 support libraries.
+* Improved speed of video loading with internal player.
+* Reduce overall size of the APK by half.
+* Fix bugs found while writing unit tests for Remote key handlers in video playback.
+
 
 1.8.3-M1
 ====
