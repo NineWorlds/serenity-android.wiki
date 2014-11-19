@@ -2,6 +2,7 @@ Transcoding
 -----
 
 **Why doesn't Serenity support Channels?**
+
 **Why doesn't Serenity support Transcoding of Video and Audio?**
 
 This is because the app needs to make use of a transcoding license key from the Plex.  Unfortunately, the terms that were given to me for such a license made it cost prohibitive for me to support Transcoding.  For this reason, Channel support is not included within Serenity as most channels need some sort of transcoding to correctly play them.    If the commercial terms for the license are changed, or the fees required are lowered, then I would support transcoding.  I'm not against paying for a license, but it just isn't cost effective for me to do so at this time.
