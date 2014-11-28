@@ -13,6 +13,22 @@ Android TV
 
 Android TV devices include the developer ADT-1, and the Nexus Player.  Other manufactures will be releasing devices that make use of Android TV and each may have their own unique issues.   This section covers common problems people run into with Android TV devices.
 
+### MX Player Unsupported Codec
+
+With the most recent MX Player 1.73 release, they had to remove Dolby Digital/AC-3 support from the player.  However, you can get both DTS and AC-3 support re-instated by installing the custom codec.  You will need to download the codecs at:
+
+http://forum.xda-developers.com/apps/mx-player/mx-player-custom-codec-dts-support-t2156254
+
+Make sure you download the appropriate codec for your device.  For the ADT-1, the NEON codec works.
+
+Once you have the file down, you can copy the file over using the android ADB command:
+
+adb push filename.zip /sdcard/Download/filename.zip
+
+Replace filename.zip, with the filename you downloaded.   After the push is successful, you can launch MX Player and it will install the Custom Codec automatically.
+
+Once installed, playback of DTS and Dolby Digital audio will work as expected.  If you have questions regarding installation of the custom codec, please ask on the MX Player support forums.
+
 Server is not auto discovered:
 ====
 
