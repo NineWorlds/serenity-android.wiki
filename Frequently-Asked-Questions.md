@@ -7,7 +7,6 @@ Transcoding
 
 This is because the app needs to make use of a transcoding license key from the Plex.  Unfortunately, the terms that were given to me for such a license made it cost prohibitive for me to support Transcoding.  For this reason, Channel support is not included within Serenity as most channels need some sort of transcoding to correctly play them.    If the commercial terms for the license are changed, or the fees required are lowered, then I would support transcoding.  I'm not against paying for a license, but it just isn't cost effective for me to do so at this time.
 
-
 Android TV
 ----
 
@@ -29,17 +28,13 @@ Replace filename.zip, with the filename you downloaded.   After the push is succ
 
 Once installed, playback of DTS and Dolby Digital audio will work as expected.  If you have questions regarding installation of the custom codec, please ask on the MX Player support forums.
 
-Server is not auto discovered:
-====
+### Server is not auto discovered:
 
 Please see the article regarding MyPlex in how to fix these issues:
 
 https://github.com/NineWorlds/serenity-android/wiki/MyPlex
 
-
-
-No Audio or Video
-=====
+### No Audio or Video
 
 The Android TV devices base units only support MP4/MKV containers, and AAC audio and pass through of AC-3. If you are trying to use the internal video player, it will only reliably play back MP4 with AAC audio, or MKV with AAC audio.  H.264 video is required for both containers.
 
