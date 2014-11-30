@@ -42,6 +42,16 @@ The app requires the following permissions:
 **Note:** This app makes use of Google Analytics Mobile for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  We do not 
 share this information with others.
 
+
+1.9.0-M3
+====
+Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.9.0-M3.apk
+
+* Support Android TV in App Voice Search
+* Improved performance of switching between movie browser views.
+* Last selected category is remembered until next restart of the app.
+* Numerous under the hood changes to migrate to fragments.
+
 1.9.0-M2
 ====
 Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.9.0-M2.apk
