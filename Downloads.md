@@ -42,6 +42,12 @@ The app requires the following permissions:
 **Note:** This app makes use of Google Analytics Mobile for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  We do not 
 share this information with others.
 
+1.9.0-M4
+====
+Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.9.0-M4.apk
+
+* Fix re-creation of activities
+* Fix issue when switching between Grid View and Detail view leaving movie title in action bar.
 
 1.9.0-M3
 ====
