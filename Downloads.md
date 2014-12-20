@@ -42,6 +42,15 @@ The app requires the following permissions:
 **Note:** This app makes use of Google Analytics Mobile for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  We do not 
 share this information with others.
 
+1.9.2-M1
+====
+Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.9.2-M1.apk
+
+* Updated to latest support and adt-leanback libraries
+* Address issue with force closes when activities are forced to be recreated by the OS. Mainly Nexus 10 devices.
+
+
+
 1.9.0-M4
 ====
 Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.9.0-M4.apk
