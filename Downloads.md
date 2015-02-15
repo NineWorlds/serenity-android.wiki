@@ -42,6 +42,13 @@ The app requires the following permissions:
 **Note:** This app makes use of Google Analytics Mobile for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  We do not 
 share this information with others.
 
+1.9.3-M1
+====
+Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.9.3-M1.apk
+
+* Bug fix release to address some force close issues on TV Show browser.
+
+
 1.9.2-M1
 ====
 Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.9.2-M1.apk
