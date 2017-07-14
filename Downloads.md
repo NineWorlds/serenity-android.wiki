@@ -42,6 +42,12 @@ The app requires the following permissions:
 **Note:** This app makes use of Google Analytics Mobile for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  We do not 
 share this information with others.
 
+2.0.0-M2
+Download: https://github.com/NineWorlds/serenity-android/releases/tag/v2.0.0-M2
+
+Full release notes at the link above.
+
+
 1.9.5-M1
 ====
 Download: http://nineworlds.github.com/serenity-android/downloads/Serenity-1.9.5-M1.apk
