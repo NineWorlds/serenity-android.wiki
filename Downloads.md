@@ -43,6 +43,7 @@ The app requires the following permissions:
 share this information with others.
 
 2.0.0-M2
+====
 Download: https://github.com/NineWorlds/serenity-android/releases/tag/v2.0.0-M2
 
 Full release notes at the link above.
