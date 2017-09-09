@@ -42,6 +42,22 @@ The app requires the following permissions:
 **Note:** This app makes use of Google Analytics Mobile for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  We do not 
 share this information with others.
 
+2.0.0-M3
+====
+Download: https://github.com/NineWorlds/serenity-android/releases/tag/v2.0.0-M3
+
+* Implements basic Plex Universal Transcoder Support.  See release notes for more information.
+* Implements Exoplayer for internal player.
+* AVI files will always be transcoded.
+* AC-3 Audio should play on those devices that support it.  Tested with Android TV MiBOX.
+
+
+What's not working:
+* Subtitles
+* Old serenity custom Info display, this will be brought back in 2.0.0-M4.
+* Seeking within transcoded video files.
+
+
 2.0.0-M2
 ====
 Download: https://github.com/NineWorlds/serenity-android/releases/tag/v2.0.0-M2
