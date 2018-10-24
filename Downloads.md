@@ -24,6 +24,12 @@ This application is best optimized for 7inch or larger screens, and is ideally u
 
 If you don't purchase from the play store, consider a donation to help fund further development.
 
+Emby Media Server Permissions
+----
+
+* Users should not require Password or Pin authentication
+* Emby Connect is not supported
+
 Plex Media Server Permissions
 ----
 
@@ -41,6 +47,17 @@ The app requires the following permissions:
 
 **Note:** This app makes use of Google Analytics Mobile for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  We do not 
 share this information with others.
+
+2.0.0-M6
+Download: https://github.com/NineWorlds/serenity-android/releases/tag/v2.0.0-M6
+
+* Full support for Emby Media Sever 3.13 or higher.
+* Transcoding and Direct Play
+* Multiple User login support for Emby Media Servers
+* Updated preferences screen
+* Toggle Watched Status of videos and series.
+* Improved navigation and image animations.
+ 
 
 2.0.0-M3
 ====
