@@ -1,6 +1,6 @@
 <img src="https://lh5.googleusercontent.com/-ss0pVC9WI6E/UWXzbaQ0EqI/AAAAAAAAAOs/KZ8mfMcaaUQ/s512/serenity-bonsai-logo.png" alt="Serenity for Google TV" align="right" width="250" height="250" style="margin-right:10px;" /> **Welcome to the Serenity for Android/Google TV wiki!**
 
-*Serenity for Android* is a [Plex Media Server](http://www.plexapp.com/) and [Emby Media Server](https://www.emby.com/) client.  It is an alternative Android TV and Fire TV applicatiosn for browsing and playing content served one of the servers.  This is an open source project so the source code is freely available and can be forked and modified.  Contributions are always welcome from the community.
+*Serenity for Android* is a [Plex Media Server](http://www.plexapp.com/) and [Emby Media Server](https://emby.media/) client.  It is an alternative Android TV and Fire TV applicatiosn for browsing and playing content served one of the servers.  This is an open source project so the source code is freely available and can be forked and modified.  Contributions are always welcome from the community.
 
 This is optimized for home use with a large screen TV.
 
