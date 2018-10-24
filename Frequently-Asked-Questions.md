@@ -90,7 +90,7 @@ It is unfortunate that Amazon has gone the route where they only support Dolby D
 Game Controller Support
 =====
 
-Game controllers are mostly supported.  Ones I know that work are OnLive Game Controller and PS 3 controller.  The game controller must send back the standard Android D-Pad and Button keycodes in order for Serenity to handle them correctly.  If it sends something that is different than the standards, then it won't support them.   This has been tested on a variety of devices from OUYA to Google TV devices.  So Amazon Fire TV should work the same unless they have messed with the keycodes.
+Game controllers are mostly supported.  Ones I know that work are OnLive Game Controller and PS 3 controller.  The game controller must send back the standard Android D-Pad and Button keycodes in order for Serenity to handle them correctly.  If it sends something that is different than the standards, then it won't support them.   This has been tested on a variety of devices from OUYA to Android TV devices.  So Amazon Fire TV should work the same unless they have messed with the keycodes.
 
 
 MyPlex Support
