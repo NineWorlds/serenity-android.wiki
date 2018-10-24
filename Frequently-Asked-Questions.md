@@ -66,6 +66,9 @@ Note that if you use the internal player then MKVs that have AC-3 audio will pla
 
 No Sound when playing back Dolby Digital audio on the Amazon Fire TV
 =====
+
+**With Serenity 2.0.0 this is not a problem as transcoding is supported.**
+
 Dolby Digital is only supported with the Amazon Fire TV if the media in question is using an MP4 container.  MKVs, MPEGS, M2TS, or other containers will not play back the video with sound.  Only MP4s will work.  
 
 The work around for these cases are the following.
