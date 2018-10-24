@@ -1,4 +1,4 @@
-** Planned to be updated in 2.1.0 **
+**Planned to be updated in 2.1.0**
 
 The following are the current Remote and Keyboard short cuts supported by Serenity as of version 1.2.4.
 
