@@ -1,8 +1,8 @@
 <img src="https://lh5.googleusercontent.com/-ss0pVC9WI6E/UWXzbaQ0EqI/AAAAAAAAAOs/KZ8mfMcaaUQ/s512/serenity-bonsai-logo.png" alt="Serenity for Google TV" align="right" width="250" height="250" style="margin-right:10px;" /> **Welcome to the Serenity for Android/Google TV wiki!**
 
-*Serenity for Android* is a [Plex Media Server](http://www.plexapp.com/) client.  It is an alternative Google TV or Android tablet application for browsing and playing content served by a plex media server.   This is very much still in development and currently only Direct Play of video content is supported.   Transcoding is not supported.   This is an open source project so the source code is freely available and can be forked and modified.  Contributions are always welcome from the community.
+*Serenity for Android* is a [Plex Media Server](http://www.plexapp.com/) and [Emby Media Server](https://www.emby.com/) client.  It is an alternative Android TV and Fire TV applicatiosn for browsing and playing content served one of the servers.  This is an open source project so the source code is freely available and can be forked and modified.  Contributions are always welcome from the community.
 
-This is optimized for home use with a large screen TV or a tablet.  It may run on phones but is not optimized for the smaller screens.
+This is optimized for home use with a large screen TV.
 
 <a href="https://play.google.com/store/apps/details?id=us.nineworlds.serenity">
   <img alt="Get it on Google Play"
@@ -11,9 +11,6 @@ This is optimized for home use with a large screen TV or a tablet.  It may run o
 
 Also Available for the Amazon Fire TV, Kindle Fire, and Android devices from the Amazon App Store.
 <a href="http://www.amazon.com/gp/product/B00H3UBS2O/ref=sr_1_3"><img class="aligncenter size-full wp-image-1034" src="http://intellectualcramps.files.wordpress.com/2013/12/6a0148c71fb71b970c0153901475c3970b-pi.png" alt="6a0148c71fb71b970c0153901475c3970b-pi" width="300" height="100" /></a>
-
-
-You can follow the activity on our <a href="https://plus.google.com/100427843958963974912" rel="publisher">Google+</a> page as well, join the discussion, help shape the future of Serenity.
 
 More information about Serenity can be found in the FLOSS Weekly interview:
 
@@ -46,21 +43,15 @@ Donations to the project are appreciated.  This is a project developed as a hobb
 Compatibility:
 -----
 
-* Google TV 2.x or higher
-* Android 3.2 or higher for tablets
-* Test with the following devices:  Logitech Revue, LG, Vizio Costar, and Sony GTV devices.  Others should work as well.
-* Nexus 7 running Android 4.2.1
+* Android TV or Amazon Fire TV
 * Android Internet TV devices running Ice Cream Sandwich or higher.
-* Tested with Plex Media Server 0.9.7.11, 0.9.7.7, 0.9.7.3.  Reports that 0.9.6.9 should work, other versions we need help from the community to debug.
-
-**Note that some users are reporting issues when trying to install after downloading using the Google TV internal chrome web browser.  Try downloading from a PC and using FTP or a usb stick to put the apk on the device.  Then use an app like ES File Explorer to install the APK.**
-
+* Tested with Plex Media Server and Emby Server 3.13.
 
 <a name="features"/>
 Features
 ---
 
-The app provides access to your Plex Media Server data that is served locally.  It is optimized for a 10ft viewing experience but works well on 7inch or larger android tablet screens.
+The app provides access to your Plex Media Server data that is served locally.  It is optimized for a 10ft viewing experience.
 
 * Optimized for 720p or larger video resolutions. 
 * Movie Browsing - Browse your existing content.
@@ -68,25 +59,27 @@ The app provides access to your Plex Media Server data that is served locally.  
 * Category and Secondary Category filters for Movies and TV Shows
 * Ability to use an External player if you have one you particularly like.  
   * External players are recommended for use with Tablets as codec availability is better.
-* Internal Video player that makes use of Plex Media Server metadata for playback.
+* Internal Video player that makes use of Plex Media Server/Emby Media SErver metadata for playback.
   * TV Show/Movie Poster
   * Video Resolution
   * Audio Format
   * Video Format
   * Audio Channels
 * Resume ability for picking up where you left off with a video.
-* Video Queue and Continuous Play back of items in the queue.
-* On Screen Display enabled and disabled by pressing **Info** button on a Google TV remote.
-* Preference setting to use the Plex Media Server calculated aspect ratio for playback.
+* Video Queue and Continuous Play back of items in the queue **Coming in 2.1.0**
 * Movie/TV Show watched/unwatched count.
 * Filter browsing views by Recently Added, Recently Viewed, Unwatched, On Deck, and much more.
-* Downloadd videos to external storage to be played with an external media player.
-* In app search for Movies.  Usefull if you have a large movie collection.
+* In app search for Movies.  Useful if you have a large movie collection.
 
-Why no transcoding support?
+Transcoding support?
 ====
 
-Transcoding of videos is currently not supported.  While there is an enhancement request for this, no timeframe is set to support this.  In many cases if an external player is used on Tablets, transcoding of local media is not necessary.   In many cases for Google TV, content can be played directly, only in limited cases like the Vizio Costar and Dolby Digital and DTS would transcoding be useful if an AV receiver or sound bar that supports those formats is not in use.
+Transcoding of videos is currently supported.  The application will try and determine if Direct Streaming or Transcoding is needed based on the codecs your device can support.  If transcoding is necessary, it will prefer transcoding to MKV, H264, and AAC audio.
+
+Subtitles and Transcoding
+====
+
+**Subtitles will be re-enabled in 2.1.0**
 
 Where subtitles need to be transcoded, there are plans to natively support subtitles within the app so transcoding will not be necessary for this.  If you can, it is suggested to re-encode the video currently to burn in the subtitles.  Applications such as Handbrake can help with the re-encoding process.
 
@@ -96,8 +89,6 @@ If you need to have AC3 or DTS, you may want to look at using a container format
 Recommended companion apps:
 ----
 
-* [aVia Media Player](https://play.google.com/store/apps/details?id=com.videon.android.mediaplayer&feature=nav_result#?t=W251bGwsMSwyLDNd)
-* [ViMu Player for Google TV](https://play.google.com/store/apps/details?id=net.gtvbox.videoplayer)
 * [MX Player](https://play.google.com/store/apps/details?id=com.mxtech.videoplayer.ad&hl=en) recommended for use on a Tablet as an external player.
 * [ES File Explorer](https://play.google.com/store/apps/details?id=com.estrongs.android.pop) for installing the APK.
 
@@ -107,6 +98,13 @@ You can also use the Internal player which provides additional On Screen Display
 <a name="bugreports"/>
 Reporting Bugs:
 ---
+**Emby**
+
+Serenity currently only supports user logins with out a password or pin.  It will support the other methods in a future version.   Emby does not support Emby Connect or any Emby Premier features.
+
+Comments and feature requests can be made on the Serenity thread at Emby's [community support forum](https://emby.media/community/index.php?/topic/63883-serenity-for-android-with-emby-server-support/).
+
+**Plex**
 
 **Note:** If you are not seeing videos, please also check your Plex Media Server's Authorized network settings and our [[MyPlex]] support page.
 * In the plex media server settings: show advanced settings, network. And then under "List of networks that are allowed without auth" make sure your local network has the netmask spelled out explicitly  For example, 192.168.1.0/255.255.255.0 instead of 192.168.1.0/24 - the later does not work, the former does.﻿
