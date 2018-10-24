@@ -49,6 +49,7 @@ The app requires the following permissions:
 share this information with others.
 
 2.0.0-M6
+====
 Download: https://github.com/NineWorlds/serenity-android/releases/tag/v2.0.0-M6
 
 * Full support for Emby Media Sever 3.13 or higher.
