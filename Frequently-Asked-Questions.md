@@ -132,29 +132,3 @@ Serenity only supports the use of SRT external subtitles.  However, you can extr
 Another option for Google TV is to use the external player [ViMu](https://play.google.com/store/apps/details?id=net.gtvbox.videoplayer), which has some limited support for subtitles embedded in MKVs.  See their [docs](http://www.vimuplayer.com/docs/) for more information on how to enable subtitles from MKVs.
 
 Last option is to encode your videos using Handbrake so that subtitles are burned into the video.   This is useful for situations in which subtitles need to be forced at certain points in the movie, but are not needed through out.
-
-OUYA
-====
-
-**1. Does Serenity work on the OUYA**
-
-Yes, but you need to currently sideload the app, and also install MX Player (Neon) as well.
-
-**2. What formats are natively supported on the OUYA?**
-
-It appears that standard H264/MV4 and AAC for audio are supported by the OUYA.  If you have other formats
-you will need to use an external player like MX PLayer to play back the files.
-
-**3. How do I load Serenity on the OUYA?**
-
-a. Go into Make.
-b. Software
-c. Launch the web browser and go the Serenity Download page on this site.
-d. After downloading go to System-Advanced->Storage, and navigate to the Downloads section.
-e. Select Serenity and follow the on screen instructions.
-
-Serenity will be available in the MAKE section for the OUYA.
-
-**4. Are there plans to add to the OUYA store.**
-
-Yes. A version will be available in the future for the OUYA store after we tweak the code to work with the OUYA controller better.
