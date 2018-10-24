@@ -5,10 +5,12 @@ Here is a brief comparison between what is supported by Plex for Android and Ser
 <tr>
   <th>Feature</th>
   <th>Plex for Android</th>
+  <th>Emby Media Player</th>
   <th>Serenity for Android</th>
 </tr>
 <tr>
   <td>Direct Play Movies</td>
+  <td>Yes</td>
   <td>Yes</td>
   <td>Yes</td>
 </tr>
@@ -19,21 +21,25 @@ Here is a brief comparison between what is supported by Plex for Android and Ser
 </tr>
 <tr>
   <td>Queue Movies and TV Shows</td>
-  <td>No</td>
   <td>Yes</td>
+  <td>Unknown</td>
+  <td>2.1.0</td>
 </tr>
 <tr>
   <td>Continuous Play of Movies/TV Shows</td>
-  <td>No</td>
   <td>Yes</td>
+  <td>Unknown</td>
+  <td>2.1.0</td>
 </tr>
 <tr>
   <td>Transcoding support</td>
   <td>Yes</td>
-  <td>No</td>
+  <td>Yes</td>
+  <td>Yes</td>
 </tr>
 <tr>
    <td>Server Discovery</td>
+   <td>Yes</td>
    <td>Yes</td>
    <td>Yes</td>
 </tr>
@@ -41,19 +47,23 @@ Here is a brief comparison between what is supported by Plex for Android and Ser
   <td>Detail Meta Data for Movies and TV Shows</td>
   <td>Yes</td>
   <td>Yes</td>
+  <td>Yes</td>
 </tr>
 <tr>
   <td>Support Resume playback</td>
+  <td>Yes</td>
   <td>Yes</td>
   <td>Yes</td>
 </tr>
 <tr>
   <td>Support Resume playback with External Players</td>
   <td>No</td>
+  <td>Unknown</td>
   <td>Yes</td>
 </tr>
 <tr>
-  <td>Google TV support</td>
+  <td>Android TV support</td>
+  <td>Yes</td>
   <td>Yes</td>
   <td>Yes</td>
 </tr>
@@ -61,16 +71,19 @@ Here is a brief comparison between what is supported by Plex for Android and Ser
   <td>Tablet Support</td>
   <td>Yes</td>
   <td>Yes</td>
+  <td>No</td>
 </tr>
 <tr>
   <td>Phone Support</td>
   <td>Yes</td>
-  <td>Limited - large screen phones only</td>
+  <td>Yes</td>
+  <td>No</td>
 </tr>
 <tr>
   <td>Music Library Support</td>
   <td>Yes</td>
   <td>Yes</td>
+  <td>No</td>
 </tr>
 <tr>
    <td>MyPlex</td>
@@ -80,36 +93,43 @@ Here is a brief comparison between what is supported by Plex for Android and Ser
 <tr>
    <td>Download Videos to Device</td>
    <td>Yes - Requires MyPlex and Plex Pass</td>
-   <td>Yes - No PlexPass required, Long Press movie or episode, select "Download to Device".</td>
+   <td>Yes - Emby Premier</td>
+   <td>No</td>
 </tr>
 <tr>
-   <td>Plex Channel Support</td>
+   <td>Channel Support</td>
    <td>Yes</td>
-   <td>No - Netcast support is planned in the future</td>
+   <td>Yes</td>
+   <td>No</td>
 </tr>
 <tr>
    <td>Photo Support</td>
    <td>Yes</td>
-   <td>Planned</td>
+   <td>Yes</td>
+   <td>No</td>
 </tr>
 <tr>
    <td>Second Screen Support</td>
    <td>Yes - using Plex Remote protocol</td>
-   <td>Yes - using Able Remote and Google TV. Long press a movie or episode, select "Play on TV".</td>
+   <td>Yes</td>
+   <td>No</td>
 </tr>
 <tr>
    <td>Keyboard Optimizations</td>
    <td>Limited</td>
+   <td>Unknown</td>
    <td>Yes - See the [[Remote and Keyboard Controls]] page for complete listing</td>
 </tr>
 <tr>
    <td>Remote Control Navigation Optimizations</td>
    <td>Limited</td>
+   <td>Unknown</td>
    <td>See the [[Remote and Keyboard Controls]] page for complete listing</td>
 </tr>
 <tr>
    <td>Chromecast Support</td>
-   <td>Planned</td>
-   <td>Planned - for direct play items only</td>
+   <td>Yes</td>
+   <td>Yes</td>
+   <td>No</td>
 </tr>
 </table>
