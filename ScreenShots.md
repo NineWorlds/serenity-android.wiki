@@ -20,7 +20,7 @@
 
 <img src="https://i.imgur.com/IhlYT6K.jpg"/>
 
-<img src="https://i.imgur.com/oFnCnp7.jpg/>
+<img src="https://i.imgur.com/oFnCnp7.jpg"/>
 
 <img src="https://i.imgur.com/ErYEE7z.jpg"/>
 
