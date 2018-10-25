@@ -21,23 +21,17 @@ Try to keep formatting of the original files if possible.  Again this just makes
 Building
 ====
 
-This requires that you have used the maven-android-sdk-deployer project to install and deploy the Android 3.2 SDK to your maven repository.
-
-https://github.com/mosabua/maven-android-sdk-deployer
-
 Make sure to set the ANDROID_HOME environement variable to the location where your SDK is deployed.
 
-Maven 3.x is required as well.
+The project use gradle so to build the project:
 
-http://maven.apache.org/download.cgi
+./gradlew clean assembleDebug
 
-To build the APK and APKLibraries from the command line:
+If you want to run tests:
 
-mvn clean install
+./gradlew clean testDebug
 
-The application APK will be in serenity-app/target. You can sideload this APK on your Android device.
 
-Support for Gradle will be added once the tooling around it matures for android.
 
 Developer Resources
 =====
