@@ -48,6 +48,15 @@ The app requires the following permissions:
 **Note:** This app makes use of Google Analytics Mobile for error reporting and analytics.  The analytics information is limited to what device and how many people are using what version of the app.  We do not 
 share this information with others.
 
+2.0.0-M8
+====
+Download: https://github.com/NineWorlds/serenity-android/releases/tag/v2.0.0-M8
+
+* Bug fix release.
+* Fixes periodic buffering indicator when playing video.
+* Re-Enables quick navigation (see Keyboard Keys section).
+* Game Controller L1 and R2 provide paging support for movies and tv shows.
+
 2.0.0-M6
 ====
 Download: https://github.com/NineWorlds/serenity-android/releases/tag/v2.0.0-M6
