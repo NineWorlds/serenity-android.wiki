@@ -1,3 +1,12 @@
+Plex
+-----
+**Why can't I see my server**
+
+Plex by default comes with internal security turned on.  You have to log in through Plex Pass, and unfortunately they don't document this API.   If you wan to use Serenity you need to turn off Security and allow everybody on the local network to access the system.   If you need external access to Plex, you probably don't want to use Serenity as disabling security is not recommended if you are accessing a server remotely.
+
+See: MyPlex in this FAQ.
+
+
 Transcoding
 -----
 
